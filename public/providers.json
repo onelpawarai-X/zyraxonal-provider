@@ -2055,7 +2055,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 610
+    "model_count": 608
   },
   "nearai": {
     "id": "nearai",
@@ -2570,7 +2570,7 @@
     "api": "https://router.requesty.ai/v1",
     "name": "Requesty",
     "doc": "https://www.requesty.ai/models",
-    "model_count": 179
+    "model_count": 203
   },
   "routing-run": {
     "id": "routing-run",
@@ -3271,7 +3271,7 @@
     "npm": "venice-ai-sdk-provider",
     "name": "Venice AI",
     "doc": "https://docs.venice.ai",
-    "model_count": 134
+    "model_count": 135
   },
   "vercel": {
     "id": "vercel",
