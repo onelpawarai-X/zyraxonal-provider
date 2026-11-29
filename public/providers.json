@@ -1517,7 +1517,7 @@
     "api": "https://kenari.id/v1",
     "name": "Kenari",
     "doc": "https://kenari.id/docs",
-    "model_count": 82
+    "model_count": 83
   },
   "kilo": {
     "id": "kilo",
