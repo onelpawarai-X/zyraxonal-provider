@@ -227,7 +227,7 @@
     "api": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
     "name": "Alibaba",
     "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
-    "model_count": 38
+    "model_count": 45
   },
   "alibaba-cn": {
     "id": "alibaba-cn",
@@ -238,7 +238,7 @@
     "api": "https://dashscope.aliyuncs.com/compatible-mode/v1",
     "name": "Alibaba (China)",
     "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
-    "model_count": 69
+    "model_count": 74
   },
   "alibaba-coding-plan": {
     "id": "alibaba-coding-plan",
@@ -601,7 +601,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 19
+    "model_count": 24
   },
   "clarifai": {
     "id": "clarifai",
@@ -1197,7 +1197,7 @@
     "api": "https://router.hostinger.com/v1",
     "name": "Hostinger Router",
     "doc": "https://www.hostinger.com/ai-router",
-    "model_count": 8
+    "model_count": 7
   },
   "hpc-ai": {
     "id": "hpc-ai",
@@ -1528,7 +1528,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 459
+    "model_count": 457
   },
   "kimi-code-plan-cn": {
     "id": "kimi-code-plan-cn",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 518
+    "model_count": 515
   },
   "llmtech": {
     "id": "llmtech",
@@ -2055,7 +2055,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 607
+    "model_count": 609
   },
   "nearai": {
     "id": "nearai",
@@ -2210,7 +2210,7 @@
     "api": "https://api.ofox.ai/v1",
     "name": "Ofox",
     "doc": "https://ofox.ai/docs",
-    "model_count": 157
+    "model_count": 101
   },
   "ollama-cloud": {
     "id": "ollama-cloud",
@@ -2253,7 +2253,7 @@
     "api": "https://opencode.ai/inference/go/openai/v1",
     "name": "OpenCode Go",
     "doc": "https://opencode.ai/v2/docs/console/go/",
-    "model_count": 44
+    "model_count": 45
   },
   "openreason": {
     "id": "openreason",
@@ -2275,7 +2275,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 373
+    "model_count": 371
   },
   "opper": {
     "id": "opper",
@@ -2297,7 +2297,7 @@
     "api": "https://api.orcarouter.ai/v1",
     "name": "OrcaRouter",
     "doc": "https://docs.orcarouter.ai",
-    "model_count": 117
+    "model_count": 146
   },
   "outerlabs": {
     "id": "outerlabs",
@@ -2570,7 +2570,7 @@
     "api": "https://router.requesty.ai/v1",
     "name": "Requesty",
     "doc": "https://www.requesty.ai/models",
-    "model_count": 210
+    "model_count": 208
   },
   "routing-run": {
     "id": "routing-run",
@@ -2833,7 +2833,7 @@
     "api": "https://api.stepfun.com/v1",
     "name": "StepFun (China)",
     "doc": "https://platform.stepfun.com/docs/zh/overview/concept",
-    "model_count": 9
+    "model_count": 10
   },
   "stepfun-ai": {
     "id": "stepfun-ai",
@@ -2844,7 +2844,7 @@
     "api": "https://api.stepfun.ai/v1",
     "name": "StepFun (Global)",
     "doc": "https://platform.stepfun.ai/docs/en/overview/concept",
-    "model_count": 8
+    "model_count": 9
   },
   "stepfun-ai-step-plan": {
     "id": "stepfun-ai-step-plan",
@@ -2855,7 +2855,7 @@
     "api": "https://api.stepfun.ai/step_plan/v1",
     "name": "StepFun Step Plan (Global)",
     "doc": "https://platform.stepfun.ai/docs/en/step-plan/integrations/reasoning-api",
-    "model_count": 4
+    "model_count": 5
   },
   "stepfun-step-plan": {
     "id": "stepfun-step-plan",
@@ -2866,7 +2866,7 @@
     "api": "https://api.stepfun.com/step_plan/v1",
     "name": "StepFun Step Plan (China)",
     "doc": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
-    "model_count": 6
+    "model_count": 7
   },
   "stepping-stone": {
     "id": "stepping-stone",
@@ -3085,7 +3085,7 @@
     "npm": "@ai-sdk/togetherai",
     "name": "Together AI",
     "doc": "https://docs.together.ai/docs/serverless-models",
-    "model_count": 27
+    "model_count": 26
   },
   "tokengo": {
     "id": "tokengo",
@@ -3281,7 +3281,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 418
+    "model_count": 419
   },
   "verda": {
     "id": "verda",
@@ -3292,7 +3292,7 @@
     "api": "https://inference.verda.com/v1",
     "name": "Verda",
     "doc": "https://docs.verda.com/inference/quickstart/",
-    "model_count": 1
+    "model_count": 2
   },
   "vispark": {
     "id": "vispark",
