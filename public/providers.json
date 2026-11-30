@@ -249,7 +249,7 @@
     "api": "https://coding-intl.dashscope.aliyuncs.com/v1",
     "name": "Alibaba Coding Plan",
     "doc": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
-    "model_count": 7
+    "model_count": 6
   },
   "alibaba-coding-plan-cn": {
     "id": "alibaba-coding-plan-cn",
@@ -260,7 +260,7 @@
     "api": "https://coding.dashscope.aliyuncs.com/v1",
     "name": "Alibaba Coding Plan (China)",
     "doc": "https://help.aliyun.com/zh/model-studio/coding-plan",
-    "model_count": 7
+    "model_count": 6
   },
   "alibaba-token-plan": {
     "id": "alibaba-token-plan",
@@ -1058,7 +1058,7 @@
   "github-copilot": {
     "id": "github-copilot",
     "env": [
-      "GITHUB_TOKEN"
+      "COPILOT_GITHUB_TOKEN"
     ],
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.githubcopilot.com",
@@ -1241,7 +1241,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 105
+    "model_count": 106
   },
   "humain": {
     "id": "humain",
@@ -1517,7 +1517,7 @@
     "api": "https://kenari.id/v1",
     "name": "Kenari",
     "doc": "https://kenari.id/docs",
-    "model_count": 83
+    "model_count": 87
   },
   "kilo": {
     "id": "kilo",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 519
+    "model_count": 518
   },
   "llmtech": {
     "id": "llmtech",
@@ -2055,7 +2055,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 608
+    "model_count": 607
   },
   "nearai": {
     "id": "nearai",
