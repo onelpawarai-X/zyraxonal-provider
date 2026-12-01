@@ -19,7 +19,7 @@
     "api": "https://routellm.abacus.ai/v1",
     "name": "Abacus",
     "doc": "https://abacus.ai/help/api",
-    "model_count": 108
+    "model_count": 50
   },
   "abliteratedllm": {
     "id": "abliteratedllm",
@@ -95,7 +95,7 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://apihub.agnes-ai.com/v1",
     "name": "Agnes AI",
-    "doc": "https://agnes-ai.com/doc",
+    "doc": "https://agnes-ai.com/en/docs/overview",
     "model_count": 4
   },
   "ai-router": {
@@ -108,17 +108,6 @@
     "name": "AI-ROUTER",
     "doc": "https://ai-router.dev/openai-compatible-api-gateway/",
     "model_count": 5
-  },
-  "ai21": {
-    "id": "ai21",
-    "env": [
-      "AI21_API_KEY"
-    ],
-    "npm": "@ai-sdk/openai-compatible",
-    "api": "https://api.ai21.com/studio/v1",
-    "name": "AI21 Labs",
-    "doc": "https://docs.ai21.com/docs/jamba-foundation-models",
-    "model_count": 2
   },
   "aiand": {
     "id": "aiand",
@@ -150,7 +139,7 @@
     "npm": "@aihubmix/ai-sdk-provider",
     "name": "AIHubMix",
     "doc": "https://docs.aihubmix.com",
-    "model_count": 169
+    "model_count": 147
   },
   "aimlapi": {
     "id": "aimlapi",
@@ -238,7 +227,7 @@
     "api": "https://dashscope.aliyuncs.com/compatible-mode/v1",
     "name": "Alibaba (China)",
     "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
-    "model_count": 74
+    "model_count": 58
   },
   "alibaba-coding-plan": {
     "id": "alibaba-coding-plan",
@@ -306,7 +295,7 @@
     "api": "https://api.ambient.xyz/v1",
     "name": "Ambient",
     "doc": "https://ambient.xyz",
-    "model_count": 12
+    "model_count": 8
   },
   "amd": {
     "id": "amd",
@@ -338,7 +327,7 @@
     "npm": "@ai-sdk/anthropic",
     "name": "Anthropic",
     "doc": "https://platform.claude.com/docs/en/models/overview",
-    "model_count": 18
+    "model_count": 16
   },
   "anyapi": {
     "id": "anyapi",
@@ -481,7 +470,7 @@
     "api": "https://api.berget.ai/v1",
     "name": "Berget.AI",
     "doc": "https://api.berget.ai",
-    "model_count": 7
+    "model_count": 4
   },
   "blueclaw": {
     "id": "blueclaw",
@@ -601,18 +590,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 24
-  },
-  "clarifai": {
-    "id": "clarifai",
-    "env": [
-      "CLARIFAI_PAT"
-    ],
-    "npm": "@ai-sdk/openai-compatible",
-    "api": "https://api.clarifai.com/v2/ext/openai/v1",
-    "name": "Clarifai",
-    "doc": "https://docs.clarifai.com/compute/inference/",
-    "model_count": 12
+    "model_count": 25
   },
   "claudinio": {
     "id": "claudinio",
@@ -634,7 +612,7 @@
     "api": "https://api.cline.bot/api/v1",
     "name": "ClinePass",
     "doc": "https://docs.cline.bot/getting-started/clinepass",
-    "model_count": 21
+    "model_count": 19
   },
   "cloudcode": {
     "id": "cloudcode",
@@ -701,7 +679,7 @@
     "api": "https://api.commandcode.ai/provider/v1",
     "name": "CommandCode",
     "doc": "https://commandcode.ai/docs/provider",
-    "model_count": 93
+    "model_count": 90
   },
   "concentrate": {
     "id": "concentrate",
@@ -833,7 +811,7 @@
     "api": "https://api.dinference.com/v1",
     "name": "DInference",
     "doc": "https://dinference.com",
-    "model_count": 6
+    "model_count": 3
   },
   "dothoosh": {
     "id": "dothoosh",
@@ -887,7 +865,7 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://echo.tracerml.ai/v1",
     "name": "Echo",
-    "doc": "https://echo.tracerml.ai/docs/api",
+    "doc": "https://app.tracerml.ai/docs",
     "model_count": 1
   },
   "edenai": {
@@ -910,7 +888,7 @@
     "api": "https://api.empiriolabs.ai/v1",
     "name": "EmpirioLabs AI",
     "doc": "https://docs.empiriolabs.ai",
-    "model_count": 62
+    "model_count": 63
   },
   "engy": {
     "id": "engy",
@@ -965,7 +943,7 @@
     "api": "https://go.fastrouter.ai/api/v1",
     "name": "FastRouter",
     "doc": "https://fastrouter.ai/models",
-    "model_count": 55
+    "model_count": 51
   },
   "fiftyx": {
     "id": "fiftyx",
@@ -1009,7 +987,7 @@
     "api": "https://cc.freemodel.dev/v1",
     "name": "FreeModel",
     "doc": "https://freemodel.dev",
-    "model_count": 10
+    "model_count": 5
   },
   "frequency": {
     "id": "frequency",
@@ -1042,7 +1020,7 @@
     "api": "https://app.frogbot.ai/api/v1",
     "name": "FrogBot",
     "doc": "https://docs.frogbot.ai",
-    "model_count": 51
+    "model_count": 46
   },
   "gisoo": {
     "id": "gisoo",
@@ -1074,7 +1052,7 @@
     "npm": "gitlab-ai-provider",
     "name": "GitLab Duo",
     "doc": "https://docs.gitlab.com/user/duo_agent_platform/",
-    "model_count": 31
+    "model_count": 28
   },
   "gmicloud": {
     "id": "gmicloud",
@@ -1109,7 +1087,7 @@
     "npm": "@ai-sdk/google-vertex",
     "name": "Vertex",
     "doc": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
-    "model_count": 58
+    "model_count": 53
   },
   "google-vertex-anthropic": {
     "id": "google-vertex-anthropic",
@@ -1153,7 +1131,7 @@
     "npm": "@ai-sdk/groq",
     "name": "Groq",
     "doc": "https://console.groq.com/docs/models",
-    "model_count": 14
+    "model_count": 13
   },
   "helicone": {
     "id": "helicone",
@@ -1164,7 +1142,7 @@
     "api": "https://ai-gateway.helicone.ai/v1",
     "name": "Helicone",
     "doc": "https://www.helicone.ai/models",
-    "model_count": 90
+    "model_count": 89
   },
   "hetzner": {
     "id": "hetzner",
@@ -1208,7 +1186,7 @@
     "api": "https://api.hpc-ai.com/inference/v1",
     "name": "HPC-AI",
     "doc": "https://www.hpc-ai.com/doc/docs/quickstart/",
-    "model_count": 9
+    "model_count": 6
   },
   "huawei-maas": {
     "id": "huawei-maas",
@@ -1229,7 +1207,7 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.hubris.pw/v1",
     "name": "Hubris",
-    "doc": "https://hubris.pw/models",
+    "doc": "https://hubris.pro/models",
     "model_count": 16
   },
   "huggingface": {
@@ -1241,7 +1219,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 106
+    "model_count": 104
   },
   "humain": {
     "id": "humain",
@@ -1274,7 +1252,7 @@
     "api": "https://api.impossibl.com/v1",
     "name": "Impossibl",
     "doc": "https://impossibl.com/docs/models",
-    "model_count": 76
+    "model_count": 67
   },
   "inception": {
     "id": "inception",
@@ -1307,7 +1285,7 @@
     "api": "https://api.inco.ai/v1",
     "name": "Inco",
     "doc": "https://platform.inco.ai/docs",
-    "model_count": 7
+    "model_count": 3
   },
   "infer": {
     "id": "infer",
@@ -1329,7 +1307,7 @@
     "api": "https://api.inferall.ai/v1",
     "name": "InferAll",
     "doc": "https://inferall.ai/docs",
-    "model_count": 6
+    "model_count": 4
   },
   "inference": {
     "id": "inference",
@@ -1337,10 +1315,10 @@
       "INFERENCE_API_KEY"
     ],
     "npm": "@ai-sdk/openai-compatible",
-    "api": "https://inference.net/v1",
+    "api": "https://api.inference.net/v1",
     "name": "Inference",
-    "doc": "https://inference.net/models",
-    "model_count": 9
+    "doc": "https://inference.net/models/",
+    "model_count": 3
   },
   "inference-coop": {
     "id": "inference-coop",
@@ -1418,7 +1396,7 @@
     "api": "https://api.intelligence.io.solutions/api/v1",
     "name": "IO.NET",
     "doc": "https://io.net/docs/guides/intelligence/io-intelligence",
-    "model_count": 17
+    "model_count": 11
   },
   "isoquant": {
     "id": "isoquant",
@@ -1440,18 +1418,7 @@
     "api": "https://api.iteracompute.com/v1",
     "name": "IteraCompute",
     "doc": "https://iteracompute.com/docs.html",
-    "model_count": 27
-  },
-  "jad-ai": {
-    "id": "jad-ai",
-    "env": [
-      "JAD_API_KEY"
-    ],
-    "npm": "@ai-sdk/openai-compatible",
-    "api": "https://jadai.freesrv.com/v1",
-    "name": "Jad AI",
-    "doc": "https://jadai.freesrv.com/docs",
-    "model_count": 3
+    "model_count": 22
   },
   "jalapeno": {
     "id": "jalapeno",
@@ -1473,7 +1440,7 @@
     "api": "https://api.jiekou.ai/openai",
     "name": "Jiekou.AI",
     "doc": "https://docs.jiekou.ai/docs/support/quickstart?utm_source=github_models.dev",
-    "model_count": 61
+    "model_count": 38
   },
   "joingonka": {
     "id": "joingonka",
@@ -1517,7 +1484,7 @@
     "api": "https://kenari.id/v1",
     "name": "Kenari",
     "doc": "https://kenari.id/docs",
-    "model_count": 87
+    "model_count": 86
   },
   "kilo": {
     "id": "kilo",
@@ -1549,7 +1516,7 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.kimi.ai/coding/v1",
     "name": "Kimi For Coding (kimi.ai)",
-    "doc": "https://www.kimi.ai/code/docs/en/kimi-code/models.html",
+    "doc": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
     "model_count": 6
   },
   "kitani": {
@@ -1637,7 +1604,7 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://router.inference.ai.exchange/v1",
     "name": "Liquid Inference",
-    "doc": "https://inference.ai.exchange/docs",
+    "doc": "https://liquidinference.ai/docs",
     "model_count": 8
   },
   "lithosai": {
@@ -1671,18 +1638,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 515
-  },
-  "llmtech": {
-    "id": "llmtech",
-    "env": [
-      "LLMTECH_API_KEY"
-    ],
-    "npm": "@ai-sdk/openai-compatible",
-    "api": "https://api.llmtech.eu/v1",
-    "name": "LLM Tech",
-    "doc": "https://llmtech.eu/models/qwen3.8-27b",
-    "model_count": 1
+    "model_count": 514
   },
   "llmtr": {
     "id": "llmtr",
@@ -1693,7 +1649,7 @@
     "api": "https://llmtr.com/v1",
     "name": "LLMTR",
     "doc": "https://llmtr.com/docs",
-    "model_count": 32
+    "model_count": 23
   },
   "lmstudio": {
     "id": "lmstudio",
@@ -1792,7 +1748,7 @@
     "api": "https://api.meganova.ai/v1",
     "name": "Meganova",
     "doc": "https://docs.meganova.ai",
-    "model_count": 19
+    "model_count": 18
   },
   "melious": {
     "id": "melious",
@@ -1890,7 +1846,7 @@
     "npm": "@ai-sdk/mistral",
     "name": "Mistral",
     "doc": "https://docs.mistral.ai/getting-started/models/",
-    "model_count": 26
+    "model_count": 24
   },
   "mixlayer": {
     "id": "mixlayer",
@@ -1912,7 +1868,7 @@
     "api": "https://moark.com/v1",
     "name": "Moark",
     "doc": "https://moark.com/docs/openapi/v1#tag/%E6%96%87%E6%9C%AC%E7%94%9F%E6%88%90",
-    "model_count": 10
+    "model_count": 8
   },
   "modal": {
     "id": "modal",
@@ -1934,7 +1890,7 @@
     "api": "https://api.modeloracle.com/api/v1",
     "name": "Model Oracle AI",
     "doc": "https://www.modeloracle.com/setup/",
-    "model_count": 15
+    "model_count": 14
   },
   "modelis": {
     "id": "modelis",
@@ -1978,7 +1934,7 @@
     "api": "https://api.moneo.one/v1",
     "name": "Moneo",
     "doc": "https://moneo.one/api.html",
-    "model_count": 12
+    "model_count": 9
   },
   "moonshotai": {
     "id": "moonshotai",
@@ -2055,7 +2011,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 609
+    "model_count": 606
   },
   "nearai": {
     "id": "nearai",
@@ -2077,7 +2033,7 @@
     "api": "https://api.tokenfactory.nebius.com/v1",
     "name": "Nebius Token Factory",
     "doc": "https://docs.tokenfactory.nebius.com/",
-    "model_count": 25
+    "model_count": 24
   },
   "neon": {
     "id": "neon",
@@ -2155,7 +2111,7 @@
     "api": "https://api.novita.ai/openai",
     "name": "Novita AI",
     "doc": "https://docs.novita.ai/guides/introduction",
-    "model_count": 97
+    "model_count": 73
   },
   "nvidia": {
     "id": "nvidia",
@@ -2166,7 +2122,7 @@
     "api": "https://integrate.api.nvidia.com/v1",
     "name": "Nvidia",
     "doc": "https://docs.api.nvidia.com/nim/",
-    "model_count": 43
+    "model_count": 30
   },
   "oathbreaker": {
     "id": "oathbreaker",
@@ -2242,7 +2198,7 @@
     "api": "https://opencode.ai/inference/openai/v1",
     "name": "OpenCode",
     "doc": "https://opencode.ai/v2/docs/console/models/",
-    "model_count": 147
+    "model_count": 146
   },
   "opencode-go": {
     "id": "opencode-go",
@@ -2253,7 +2209,7 @@
     "api": "https://opencode.ai/inference/go/openai/v1",
     "name": "OpenCode Go",
     "doc": "https://opencode.ai/v2/docs/console/go/",
-    "model_count": 45
+    "model_count": 44
   },
   "openreason": {
     "id": "openreason",
@@ -2275,7 +2231,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 371
+    "model_count": 372
   },
   "opper": {
     "id": "opper",
@@ -2286,7 +2242,7 @@
     "api": "https://api.opper.ai/v3/compat",
     "name": "Opper",
     "doc": "https://opper.ai/models",
-    "model_count": 56
+    "model_count": 54
   },
   "orcarouter": {
     "id": "orcarouter",
@@ -2297,7 +2253,7 @@
     "api": "https://api.orcarouter.ai/v1",
     "name": "OrcaRouter",
     "doc": "https://docs.orcarouter.ai",
-    "model_count": 146
+    "model_count": 136
   },
   "outerlabs": {
     "id": "outerlabs",
@@ -2341,7 +2297,7 @@
     "api": "https://api.paretoinference.com/v1",
     "name": "Pareto Inference",
     "doc": "https://docs.paretoinference.com/",
-    "model_count": 3
+    "model_count": 2
   },
   "pendra": {
     "id": "pendra",
@@ -2373,7 +2329,7 @@
     "api": "https://api.perplexity.ai/v1",
     "name": "Perplexity Agent",
     "doc": "https://docs.perplexity.ai/docs/agent-api/models",
-    "model_count": 45
+    "model_count": 36
   },
   "phala": {
     "id": "phala",
@@ -2406,7 +2362,7 @@
     "api": "https://api.fastino.ai/v1",
     "name": "Pioneer",
     "doc": "https://agent.fastino.ai/llms.txt",
-    "model_count": 25
+    "model_count": 12
   },
   "poe": {
     "id": "poe",
@@ -2461,7 +2417,7 @@
     "api": "https://api.pinference.ai/api/v1",
     "name": "Prime Inference",
     "doc": "https://docs.primeintellect.ai/inference/overview",
-    "model_count": 74
+    "model_count": 75
   },
   "privatemode-ai": {
     "id": "privatemode-ai",
@@ -2472,7 +2428,7 @@
     "api": "http://localhost:8080/v1",
     "name": "Privatemode AI",
     "doc": "https://docs.privatemode.ai",
-    "model_count": 11
+    "model_count": 9
   },
   "proxystacks": {
     "id": "proxystacks",
@@ -2494,7 +2450,7 @@
     "api": "https://api.qhaigc.net/v1",
     "name": "QiHang",
     "doc": "https://www.qhaigc.net/docs",
-    "model_count": 9
+    "model_count": 5
   },
   "qiniu-ai": {
     "id": "qiniu-ai",
@@ -2505,7 +2461,7 @@
     "api": "https://api.qnaigc.com/v1",
     "name": "Qiniu",
     "doc": "https://developer.qiniu.com/aitokenapi",
-    "model_count": 87
+    "model_count": 45
   },
   "qvac": {
     "id": "qvac",
@@ -2515,7 +2471,7 @@
     "npm": "@qvac/ai-sdk-provider",
     "name": "QVAC",
     "doc": "https://www.npmjs.com/package/@qvac/ai-sdk-provider",
-    "model_count": 9
+    "model_count": 8
   },
   "rayline": {
     "id": "rayline",
@@ -2548,7 +2504,7 @@
     "api": "https://api.refuseless.com/v1",
     "name": "Refuseless",
     "doc": "https://docs.refuseless.com/models",
-    "model_count": 6
+    "model_count": 5
   },
   "regolo-ai": {
     "id": "regolo-ai",
@@ -2559,7 +2515,7 @@
     "api": "https://api.regolo.ai/v1",
     "name": "Regolo AI",
     "doc": "https://docs.regolo.ai/",
-    "model_count": 18
+    "model_count": 15
   },
   "requesty": {
     "id": "requesty",
@@ -2580,8 +2536,8 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.routing.run/v1",
     "name": "routing.run",
-    "doc": "https://docs.routing.run/api-reference/models",
-    "model_count": 15
+    "doc": "https://app.routing.run/docs",
+    "model_count": 3
   },
   "ruapi": {
     "id": "ruapi",
@@ -2613,7 +2569,7 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.runinfra.ai/v1",
     "name": "RunInfra",
-    "doc": "https://runinfra.ai/docs",
+    "doc": "https://www.rightnowai.co/docs/open-models",
     "model_count": 9
   },
   "sagg": {
@@ -2678,7 +2634,7 @@
     "npm": "@jerome-benoit/sap-ai-provider-v2",
     "name": "SAP AI Core",
     "doc": "https://help.sap.com/docs/sap-ai-core",
-    "model_count": 56
+    "model_count": 44
   },
   "sarvam": {
     "id": "sarvam",
@@ -2722,7 +2678,7 @@
     "api": "https://api.scx.ai/v1",
     "name": "SCX.ai",
     "doc": "https://platform.scx.ai/docs",
-    "model_count": 14
+    "model_count": 12
   },
   "sensenova": {
     "id": "sensenova",
@@ -2755,7 +2711,7 @@
     "api": "https://api.siliconflow.cn/v1",
     "name": "SiliconFlow (China)",
     "doc": "https://cloud.siliconflow.com/models",
-    "model_count": 46
+    "model_count": 37
   },
   "snowflake-cortex": {
     "id": "snowflake-cortex",
@@ -2778,7 +2734,7 @@
     "api": "https://router.sokkan.ch/v1",
     "name": "SOKKAN Router",
     "doc": "https://router.sokkan.ch/docs",
-    "model_count": 5
+    "model_count": 4
   },
   "sparrowcodes": {
     "id": "sparrowcodes",
@@ -2800,7 +2756,7 @@
     "api": "https://api.openai-compat.model-serving.eu01.onstackit.cloud/v1",
     "name": "STACKIT",
     "doc": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/basics/available-shared-models",
-    "model_count": 8
+    "model_count": 7
   },
   "standardcompute": {
     "id": "standardcompute",
@@ -2811,7 +2767,7 @@
     "api": "https://api.stdcmpt.com/v1",
     "name": "Standard Compute",
     "doc": "https://docs.standardcompute.com/models",
-    "model_count": 40
+    "model_count": 36
   },
   "steadyrouter": {
     "id": "steadyrouter",
@@ -2921,7 +2877,7 @@
     "api": "https://api.synthetic.new/openai/v1",
     "name": "Synthetic",
     "doc": "https://synthetic.new/pricing",
-    "model_count": 8
+    "model_count": 7
   },
   "synthorai": {
     "id": "synthorai",
@@ -3217,7 +3173,7 @@
     "api": "https://api.unorouter.com/v1",
     "name": "UnoRouter",
     "doc": "https://unorouter.com/models",
-    "model_count": 23
+    "model_count": 14
   },
   "unrestricted": {
     "id": "unrestricted",
@@ -3228,7 +3184,7 @@
     "api": "https://api.unrestricted.sh/v1",
     "name": "Unrestricted",
     "doc": "https://unrestricted.sh/reference",
-    "model_count": 4
+    "model_count": 3
   },
   "uplinkswitch": {
     "id": "uplinkswitch",
@@ -3250,7 +3206,7 @@
     "api": "https://api.upstage.ai/v1/solar",
     "name": "Upstage",
     "doc": "https://console.upstage.ai/docs/capabilities/generate/chat",
-    "model_count": 5
+    "model_count": 2
   },
   "vancine": {
     "id": "vancine",
@@ -3271,7 +3227,7 @@
     "npm": "venice-ai-sdk-provider",
     "name": "Venice AI",
     "doc": "https://docs.venice.ai",
-    "model_count": 135
+    "model_count": 132
   },
   "vercel": {
     "id": "vercel",
@@ -3314,7 +3270,7 @@
     "api": "https://api.vivgrid.com/v1",
     "name": "Vivgrid",
     "doc": "https://vivgrid.com/docs/models",
-    "model_count": 46
+    "model_count": 33
   },
   "volcengine": {
     "id": "volcengine",
@@ -3336,7 +3292,7 @@
     "api": "https://ark.cn-beijing.volces.com/api/coding/v3",
     "name": "Volcengine Ark Coding Plan",
     "doc": "https://docs.volcengine.com/docs/ark/coding-plan-personal-get-started?lang=zh",
-    "model_count": 14
+    "model_count": 13
   },
   "vultr": {
     "id": "vultr",
@@ -3347,7 +3303,7 @@
     "api": "https://api.vultrinference.com/v1",
     "name": "Vultr",
     "doc": "https://api.vultrinference.com/",
-    "model_count": 15
+    "model_count": 9
   },
   "wafer.ai": {
     "id": "wafer.ai",
@@ -3545,7 +3501,7 @@
     "api": "https://zenmux.ai/api/v1",
     "name": "ZenMux",
     "doc": "https://zenmux.ai/docs/",
-    "model_count": 110
+    "model_count": 99
   },
   "zerogpu": {
     "id": "zerogpu",
@@ -3578,7 +3534,7 @@
     "api": "https://open.bigmodel.cn/api/coding/paas/v4",
     "name": "Zhipu AI Coding Plan",
     "doc": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-    "model_count": 5
+    "model_count": 3
   },
   "zro": {
     "id": "zro",
