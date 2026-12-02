@@ -118,7 +118,7 @@
     "api": "https://api.aiand.com/v1",
     "name": "ai&",
     "doc": "https://docs.aiand.com/",
-    "model_count": 13
+    "model_count": 11
   },
   "aigrow": {
     "id": "aigrow",
@@ -150,7 +150,7 @@
     "api": "https://api.aimlapi.com/v1",
     "name": "AI/ML API",
     "doc": "https://docs.aimlapi.com",
-    "model_count": 156
+    "model_count": 155
   },
   "ainetcafe": {
     "id": "ainetcafe",
@@ -216,7 +216,7 @@
     "api": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
     "name": "Alibaba",
     "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
-    "model_count": 45
+    "model_count": 47
   },
   "alibaba-cn": {
     "id": "alibaba-cn",
@@ -257,7 +257,7 @@
       "ALIBABA_TOKEN_PLAN_API_KEY"
     ],
     "npm": "@ai-sdk/openai-compatible",
-    "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+    "api": "https://token-plan.maas.qwencloudapi.com/compatible-mode/v1",
     "name": "Alibaba Token Plan",
     "doc": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview",
     "model_count": 27
@@ -268,7 +268,7 @@
       "ALIBABA_TOKEN_PLAN_API_KEY"
     ],
     "npm": "@ai-sdk/openai-compatible",
-    "api": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "api": "https://token-plan.maas.qianwenaiapi.com/compatible-mode/v1",
     "name": "Alibaba Token Plan (China)",
     "doc": "https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview",
     "model_count": 27
@@ -284,7 +284,7 @@
     "npm": "@ai-sdk/amazon-bedrock",
     "name": "Amazon Bedrock",
     "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
-    "model_count": 211
+    "model_count": 213
   },
   "ambient": {
     "id": "ambient",
@@ -307,6 +307,17 @@
     "name": "AMD",
     "doc": "https://developer.amd.com.cn/radeon/tokenfactory",
     "model_count": 11
+  },
+  "amd-tokenlab": {
+    "id": "amd-tokenlab",
+    "env": [
+      "AMD_TOKENLAB_API_KEY"
+    ],
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.tokenlab.amd.com/v1",
+    "name": "AMD Token Lab",
+    "doc": "https://notebooks.amd.com/tokenlab",
+    "model_count": 7
   },
   "anonrouter": {
     "id": "anonrouter",
@@ -877,7 +888,7 @@
     "api": "https://api.edenai.run/v3",
     "name": "Eden AI",
     "doc": "https://www.edenai.co/docs",
-    "model_count": 258
+    "model_count": 260
   },
   "empiriolabs": {
     "id": "empiriolabs",
@@ -888,7 +899,7 @@
     "api": "https://api.empiriolabs.ai/v1",
     "name": "EmpirioLabs AI",
     "doc": "https://docs.empiriolabs.ai",
-    "model_count": 63
+    "model_count": 65
   },
   "engy": {
     "id": "engy",
@@ -1087,7 +1098,7 @@
     "npm": "@ai-sdk/google-vertex",
     "name": "Vertex",
     "doc": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
-    "model_count": 53
+    "model_count": 52
   },
   "google-vertex-anthropic": {
     "id": "google-vertex-anthropic",
@@ -1099,7 +1110,7 @@
     "npm": "@ai-sdk/google-vertex/anthropic",
     "name": "Vertex (Anthropic)",
     "doc": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude",
-    "model_count": 18
+    "model_count": 17
   },
   "graphn": {
     "id": "graphn",
@@ -1219,7 +1230,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 104
+    "model_count": 105
   },
   "humain": {
     "id": "humain",
@@ -1484,7 +1495,7 @@
     "api": "https://kenari.id/v1",
     "name": "Kenari",
     "doc": "https://kenari.id/docs",
-    "model_count": 86
+    "model_count": 83
   },
   "kilo": {
     "id": "kilo",
@@ -1495,7 +1506,18 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 457
+    "model_count": 456
+  },
+  "kimchi": {
+    "id": "kimchi",
+    "env": [
+      "KIMCHI_API_KEY"
+    ],
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://llm.kimchi.dev/openai/v1",
+    "name": "Kimchi Inference",
+    "doc": "https://docs.kimchi.dev/docs/model-apis-pricing",
+    "model_count": 11
   },
   "kimi-code-plan-cn": {
     "id": "kimi-code-plan-cn",
@@ -1627,7 +1649,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 219
+    "model_count": 221
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -1638,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 514
+    "model_count": 518
   },
   "llmtr": {
     "id": "llmtr",
@@ -1781,7 +1803,7 @@
     "api": "https://api-gateway.merge.dev/v1/ai-sdk",
     "name": "Merge Gateway",
     "doc": "https://docs.merge.dev/merge-gateway",
-    "model_count": 211
+    "model_count": 215
   },
   "meta": {
     "id": "meta",
@@ -1967,7 +1989,7 @@
     "api": "https://api.morphllm.com/v1",
     "name": "Morph",
     "doc": "https://docs.morphllm.com",
-    "model_count": 12
+    "model_count": 13
   },
   "munito": {
     "id": "munito",
@@ -2011,7 +2033,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 606
+    "model_count": 604
   },
   "nearai": {
     "id": "nearai",
@@ -2209,7 +2231,7 @@
     "api": "https://opencode.ai/inference/go/openai/v1",
     "name": "OpenCode Go",
     "doc": "https://opencode.ai/v2/docs/console/go/",
-    "model_count": 44
+    "model_count": 45
   },
   "openreason": {
     "id": "openreason",
@@ -2231,7 +2253,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 372
+    "model_count": 368
   },
   "opper": {
     "id": "opper",
@@ -2329,7 +2351,7 @@
     "api": "https://api.perplexity.ai/v1",
     "name": "Perplexity Agent",
     "doc": "https://docs.perplexity.ai/docs/agent-api/models",
-    "model_count": 36
+    "model_count": 48
   },
   "phala": {
     "id": "phala",
@@ -2426,7 +2448,7 @@
     ],
     "npm": "@ai-sdk/openai-compatible",
     "api": "http://localhost:8080/v1",
-    "name": "Privatemode AI",
+    "name": "Privatemode",
     "doc": "https://docs.privatemode.ai",
     "model_count": 9
   },
@@ -2711,7 +2733,7 @@
     "api": "https://api.siliconflow.cn/v1",
     "name": "SiliconFlow (China)",
     "doc": "https://cloud.siliconflow.com/models",
-    "model_count": 37
+    "model_count": 39
   },
   "snowflake-cortex": {
     "id": "snowflake-cortex",
@@ -3054,6 +3076,17 @@
     "doc": "https://www.tokengo.com/docs",
     "model_count": 13
   },
+  "tokenharbor": {
+    "id": "tokenharbor",
+    "env": [
+      "TOKENHARBOR_API_KEY"
+    ],
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://tokenharbor.ai/v1",
+    "name": "Token Harbor",
+    "doc": "https://tokenharbor.ai/docs",
+    "model_count": 91
+  },
   "tokenify": {
     "id": "tokenify",
     "env": [
@@ -3227,7 +3260,7 @@
     "npm": "venice-ai-sdk-provider",
     "name": "Venice AI",
     "doc": "https://docs.venice.ai",
-    "model_count": 132
+    "model_count": 131
   },
   "vercel": {
     "id": "vercel",
@@ -3237,7 +3270,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 419
+    "model_count": 420
   },
   "verda": {
     "id": "verda",
@@ -3292,7 +3325,7 @@
     "api": "https://ark.cn-beijing.volces.com/api/coding/v3",
     "name": "Volcengine Ark Coding Plan",
     "doc": "https://docs.volcengine.com/docs/ark/coding-plan-personal-get-started?lang=zh",
-    "model_count": 13
+    "model_count": 14
   },
   "vultr": {
     "id": "vultr",
@@ -3456,7 +3489,7 @@
     "api": "https://api.z.ai/api/paas/v4",
     "name": "Z.AI",
     "doc": "https://docs.z.ai/guides/overview/pricing",
-    "model_count": 20
+    "model_count": 21
   },
   "zai-coding-plan": {
     "id": "zai-coding-plan",
@@ -3523,7 +3556,7 @@
     "api": "https://open.bigmodel.cn/api/paas/v4",
     "name": "Zhipu AI",
     "doc": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-    "model_count": 18
+    "model_count": 19
   },
   "zhipuai-coding-plan": {
     "id": "zhipuai-coding-plan",
