@@ -118,7 +118,7 @@
     "api": "https://api.aiand.com/v1",
     "name": "ai&",
     "doc": "https://docs.aiand.com/",
-    "model_count": 11
+    "model_count": 12
   },
   "aigrow": {
     "id": "aigrow",
@@ -150,7 +150,7 @@
     "api": "https://api.aimlapi.com/v1",
     "name": "AI/ML API",
     "doc": "https://docs.aimlapi.com",
-    "model_count": 155
+    "model_count": 154
   },
   "ainetcafe": {
     "id": "ainetcafe",
@@ -459,7 +459,7 @@
     "api": "https://inference.baseten.co/v1",
     "name": "Baseten",
     "doc": "https://docs.baseten.co/inference/model-apis/overview",
-    "model_count": 18
+    "model_count": 19
   },
   "bee": {
     "id": "bee",
@@ -601,7 +601,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 25
+    "model_count": 26
   },
   "claudinio": {
     "id": "claudinio",
@@ -701,7 +701,7 @@
     "api": "https://api.concentrate.ai/v1",
     "name": "Concentrate",
     "doc": "https://concentrate.ai/docs",
-    "model_count": 158
+    "model_count": 159
   },
   "confidential-ai": {
     "id": "confidential-ai",
@@ -779,7 +779,7 @@
     "api": "https://${DATABRICKS_HOST}/ai-gateway/mlflow/v1",
     "name": "Databricks",
     "doc": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
-    "model_count": 61
+    "model_count": 62
   },
   "deepinfra": {
     "id": "deepinfra",
@@ -811,7 +811,7 @@
     "api": "https://inference.do-ai.run/v1",
     "name": "DigitalOcean",
     "doc": "https://docs.digitalocean.com/products/gradient-ai-platform/details/models/",
-    "model_count": 88
+    "model_count": 87
   },
   "dinference": {
     "id": "dinference",
@@ -888,7 +888,7 @@
     "api": "https://api.edenai.run/v3",
     "name": "Eden AI",
     "doc": "https://www.edenai.co/docs",
-    "model_count": 260
+    "model_count": 261
   },
   "empiriolabs": {
     "id": "empiriolabs",
@@ -899,7 +899,7 @@
     "api": "https://api.empiriolabs.ai/v1",
     "name": "EmpirioLabs AI",
     "doc": "https://docs.empiriolabs.ai",
-    "model_count": 65
+    "model_count": 66
   },
   "engy": {
     "id": "engy",
@@ -910,7 +910,7 @@
     "api": "https://api.engy.ai/v1",
     "name": "engy",
     "doc": "https://engy.ai/pricing",
-    "model_count": 10
+    "model_count": 11
   },
   "entrim": {
     "id": "entrim",
@@ -976,7 +976,7 @@
     "api": "https://api.fireworks.ai/inference/v1/",
     "name": "Fireworks AI",
     "doc": "https://docs.fireworks.ai/getting-started/introduction",
-    "model_count": 42
+    "model_count": 43
   },
   "fortytwo": {
     "id": "fortytwo",
@@ -1020,7 +1020,7 @@
     "api": "https://api.friendli.ai/serverless/v1",
     "name": "Friendli",
     "doc": "https://friendli.ai/docs/guides/serverless_endpoints/introduction",
-    "model_count": 4
+    "model_count": 5
   },
   "frogbot": {
     "id": "frogbot",
@@ -1506,7 +1506,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 456
+    "model_count": 460
   },
   "kimchi": {
     "id": "kimchi",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 518
+    "model_count": 519
   },
   "llmtr": {
     "id": "llmtr",
@@ -1868,7 +1868,7 @@
     "npm": "@ai-sdk/mistral",
     "name": "Mistral",
     "doc": "https://docs.mistral.ai/getting-started/models/",
-    "model_count": 24
+    "model_count": 25
   },
   "mixlayer": {
     "id": "mixlayer",
@@ -2033,7 +2033,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 604
+    "model_count": 607
   },
   "nearai": {
     "id": "nearai",
@@ -2055,7 +2055,7 @@
     "api": "https://api.tokenfactory.nebius.com/v1",
     "name": "Nebius Token Factory",
     "doc": "https://docs.tokenfactory.nebius.com/",
-    "model_count": 24
+    "model_count": 25
   },
   "neon": {
     "id": "neon",
@@ -2209,7 +2209,7 @@
     "npm": "@ai-sdk/openai",
     "name": "OpenAI",
     "doc": "https://developers.openai.com/api/docs/models",
-    "model_count": 46
+    "model_count": 43
   },
   "opencode": {
     "id": "opencode",
@@ -2231,7 +2231,7 @@
     "api": "https://opencode.ai/inference/go/openai/v1",
     "name": "OpenCode Go",
     "doc": "https://opencode.ai/v2/docs/console/go/",
-    "model_count": 45
+    "model_count": 47
   },
   "openreason": {
     "id": "openreason",
@@ -2275,7 +2275,7 @@
     "api": "https://api.orcarouter.ai/v1",
     "name": "OrcaRouter",
     "doc": "https://docs.orcarouter.ai",
-    "model_count": 136
+    "model_count": 138
   },
   "outerlabs": {
     "id": "outerlabs",
@@ -2439,7 +2439,7 @@
     "api": "https://api.pinference.ai/api/v1",
     "name": "Prime Inference",
     "doc": "https://docs.primeintellect.ai/inference/overview",
-    "model_count": 75
+    "model_count": 76
   },
   "privatemode-ai": {
     "id": "privatemode-ai",
@@ -3260,7 +3260,7 @@
     "npm": "venice-ai-sdk-provider",
     "name": "Venice AI",
     "doc": "https://docs.venice.ai",
-    "model_count": 131
+    "model_count": 126
   },
   "vercel": {
     "id": "vercel",
@@ -3270,7 +3270,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 420
+    "model_count": 421
   },
   "verda": {
     "id": "verda",
