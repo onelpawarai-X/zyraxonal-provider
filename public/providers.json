@@ -304,7 +304,7 @@
     ],
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://developer.amd.com.cn/radeon/api/v1",
-    "name": "AMD",
+    "name": "AMD Token Factory (China)",
     "doc": "https://developer.amd.com.cn/radeon/tokenfactory",
     "model_count": 11
   },
@@ -315,7 +315,7 @@
     ],
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.tokenlab.amd.com/v1",
-    "name": "AMD Token Lab",
+    "name": "AMD Token Lab (Global)",
     "doc": "https://notebooks.amd.com/tokenlab",
     "model_count": 7
   },
@@ -657,7 +657,7 @@
     "npm": "ai-gateway-provider",
     "name": "Cloudflare AI Gateway",
     "doc": "https://developers.cloudflare.com/ai-gateway/",
-    "model_count": 86
+    "model_count": 87
   },
   "cloudflare-workers-ai": {
     "id": "cloudflare-workers-ai",
@@ -734,7 +734,7 @@
     "api": "https://api.cortecs.ai/v1",
     "name": "Cortecs",
     "doc": "https://api.cortecs.ai/v1/models",
-    "model_count": 111
+    "model_count": 113
   },
   "crossmodel": {
     "id": "crossmodel",
@@ -910,7 +910,7 @@
     "api": "https://api.engy.ai/v1",
     "name": "engy",
     "doc": "https://engy.ai/pricing",
-    "model_count": 11
+    "model_count": 12
   },
   "entrim": {
     "id": "entrim",
@@ -2033,7 +2033,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 613
+    "model_count": 617
   },
   "nearai": {
     "id": "nearai",
@@ -2044,7 +2044,7 @@
     "api": "https://cloud-api.near.ai/v1",
     "name": "NEAR AI Cloud",
     "doc": "https://docs.near.ai/",
-    "model_count": 61
+    "model_count": 62
   },
   "nebius": {
     "id": "nebius",
@@ -2220,7 +2220,7 @@
     "api": "https://opencode.ai/inference/openai/v1",
     "name": "OpenCode",
     "doc": "https://opencode.ai/v2/docs/console/models/",
-    "model_count": 146
+    "model_count": 148
   },
   "opencode-go": {
     "id": "opencode-go",
@@ -2439,7 +2439,7 @@
     "api": "https://api.pinference.ai/api/v1",
     "name": "Prime Inference",
     "doc": "https://docs.primeintellect.ai/inference/overview",
-    "model_count": 76
+    "model_count": 78
   },
   "privatemode-ai": {
     "id": "privatemode-ai",
@@ -2548,7 +2548,7 @@
     "api": "https://router.requesty.ai/v1",
     "name": "Requesty",
     "doc": "https://www.requesty.ai/models",
-    "model_count": 208
+    "model_count": 212
   },
   "routing-run": {
     "id": "routing-run",
