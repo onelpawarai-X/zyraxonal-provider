@@ -1230,7 +1230,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 106
+    "model_count": 107
   },
   "humain": {
     "id": "humain",
@@ -2033,7 +2033,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 619
+    "model_count": 618
   },
   "nearai": {
     "id": "nearai",
