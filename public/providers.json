@@ -601,7 +601,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 27
+    "model_count": 29
   },
   "claudinio": {
     "id": "claudinio",
@@ -734,7 +734,7 @@
     "api": "https://api.cortecs.ai/v1",
     "name": "Cortecs",
     "doc": "https://api.cortecs.ai/v1/models",
-    "model_count": 113
+    "model_count": 114
   },
   "crossmodel": {
     "id": "crossmodel",
@@ -2033,7 +2033,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 617
+    "model_count": 619
   },
   "nearai": {
     "id": "nearai",
