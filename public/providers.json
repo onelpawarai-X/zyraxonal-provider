@@ -601,7 +601,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 28
+    "model_count": 27
   },
   "claudinio": {
     "id": "claudinio",
@@ -1241,7 +1241,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 108
+    "model_count": 106
   },
   "humain": {
     "id": "humain",
@@ -1506,7 +1506,7 @@
     "api": "https://kenari.id/v1",
     "name": "Kenari",
     "doc": "https://kenari.id/docs",
-    "model_count": 83
+    "model_count": 84
   },
   "kilo": {
     "id": "kilo",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 465
+    "model_count": 471
   },
   "kimchi": {
     "id": "kimchi",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 221
+    "model_count": 223
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 522
+    "model_count": 524
   },
   "llmtr": {
     "id": "llmtr",
@@ -1814,7 +1814,7 @@
     "api": "https://api-gateway.merge.dev/v1/ai-sdk",
     "name": "Merge Gateway",
     "doc": "https://docs.merge.dev/merge-gateway",
-    "model_count": 216
+    "model_count": 221
   },
   "meta": {
     "id": "meta",
@@ -2231,7 +2231,7 @@
     "api": "https://opencode.ai/inference/openai/v1",
     "name": "OpenCode",
     "doc": "https://opencode.ai/v2/docs/console/models/",
-    "model_count": 150
+    "model_count": 151
   },
   "opencode-go": {
     "id": "opencode-go",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 367
+    "model_count": 372
   },
   "opper": {
     "id": "opper",
@@ -3467,7 +3467,7 @@
     "api": "https://token-plan-ams.xiaomimimo.com/v1",
     "name": "Xiaomi Token Plan (Europe)",
     "doc": "https://platform.xiaomimimo.com/#/docs",
-    "model_count": 2
+    "model_count": 3
   },
   "xiaomi-token-plan-cn": {
     "id": "xiaomi-token-plan-cn",
@@ -3489,7 +3489,7 @@
     "api": "https://token-plan-sgp.xiaomimimo.com/v1",
     "name": "Xiaomi Token Plan (Singapore)",
     "doc": "https://platform.xiaomimimo.com/#/docs",
-    "model_count": 2
+    "model_count": 3
   },
   "xpersona": {
     "id": "xpersona",
