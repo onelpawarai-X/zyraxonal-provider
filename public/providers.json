@@ -129,7 +129,7 @@
     "api": "https://aigrow.gg/v1",
     "name": "AIGROW",
     "doc": "https://aigrow.gg/ai-api/guide",
-    "model_count": 9
+    "model_count": 18
   },
   "aihubmix": {
     "id": "aihubmix",
@@ -284,7 +284,7 @@
     "npm": "@ai-sdk/amazon-bedrock",
     "name": "Amazon Bedrock",
     "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
-    "model_count": 217
+    "model_count": 218
   },
   "ambient": {
     "id": "ambient",
@@ -701,7 +701,7 @@
     "api": "https://api.concentrate.ai/v1",
     "name": "Concentrate",
     "doc": "https://concentrate.ai/docs",
-    "model_count": 160
+    "model_count": 162
   },
   "confidential-ai": {
     "id": "confidential-ai",
@@ -723,7 +723,7 @@
     "api": "https://inference.coralbricks.ai/v1",
     "name": "CoralBricks",
     "doc": "https://www.coralbricks.ai/docs",
-    "model_count": 1
+    "model_count": 4
   },
   "cortecs": {
     "id": "cortecs",
@@ -756,7 +756,7 @@
     "api": "https://api.inference.crusoecloud.com/v1",
     "name": "Crusoe",
     "doc": "https://docs.crusoe.ai/managed-inference/overview/index.html",
-    "model_count": 14
+    "model_count": 17
   },
   "daoxe": {
     "id": "daoxe",
@@ -789,7 +789,7 @@
     "npm": "@ai-sdk/deepinfra",
     "name": "Deep Infra",
     "doc": "https://deepinfra.com/models",
-    "model_count": 80
+    "model_count": 81
   },
   "deepseek": {
     "id": "deepseek",
@@ -954,7 +954,7 @@
     "api": "https://go.fastrouter.ai/api/v1",
     "name": "FastRouter",
     "doc": "https://fastrouter.ai/models",
-    "model_count": 51
+    "model_count": 60
   },
   "fiftyx": {
     "id": "fiftyx",
@@ -1143,7 +1143,7 @@
     "api": "https://api.greenpt.ai/v1",
     "name": "GreenPT",
     "doc": "https://docs.greenpt.ai",
-    "model_count": 41
+    "model_count": 43
   },
   "groq": {
     "id": "groq",
@@ -1174,8 +1174,8 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://inference.hetzner.com/v1",
     "name": "Hetzner",
-    "doc": "https://experiments.hetzner.com/docs/inference",
-    "model_count": 5
+    "doc": "https://docs.hetzner.com/ai/inference-api/overview",
+    "model_count": 3
   },
   "hopper": {
     "id": "hopper",
@@ -1329,7 +1329,7 @@
     "api": "https://api.inferall.ai/v1",
     "name": "InferAll",
     "doc": "https://inferall.ai/docs",
-    "model_count": 4
+    "model_count": 3
   },
   "inference": {
     "id": "inference",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 460
+    "model_count": 465
   },
   "kimchi": {
     "id": "kimchi",
@@ -1627,7 +1627,7 @@
     "api": "https://api.kunavo.com/v1",
     "name": "Kunavo",
     "doc": "https://kunavo.com/docs/quickstart?utm_source=models.dev&utm_medium=directory",
-    "model_count": 19
+    "model_count": 23
   },
   "liquid": {
     "id": "liquid",
@@ -1636,7 +1636,7 @@
     ],
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://router.inference.ai.exchange/v1",
-    "name": "Liquid Inference",
+    "name": "Architect Inference",
     "doc": "https://liquidinference.ai/docs",
     "model_count": 8
   },
@@ -1649,7 +1649,7 @@
     "api": "https://api.lithosai.cloud/v1",
     "name": "LithosAI",
     "doc": "https://docs.lithosai.com",
-    "model_count": 3
+    "model_count": 6
   },
   "llmgateway": {
     "id": "llmgateway",
@@ -1792,7 +1792,7 @@
     "api": "https://api.melious.ai/v1",
     "name": "Melious",
     "doc": "https://melious.ai/docs/reference/models",
-    "model_count": 8
+    "model_count": 7
   },
   "meragpt": {
     "id": "meragpt",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 623
+    "model_count": 624
   },
   "nearai": {
     "id": "nearai",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 363
+    "model_count": 367
   },
   "opper": {
     "id": "opper",
@@ -2286,7 +2286,7 @@
     "api": "https://api.orcarouter.ai/v1",
     "name": "OrcaRouter",
     "doc": "https://docs.orcarouter.ai",
-    "model_count": 138
+    "model_count": 139
   },
   "outerlabs": {
     "id": "outerlabs",
@@ -2603,7 +2603,7 @@
     "api": "https://api.runinfra.ai/v1",
     "name": "RunInfra",
     "doc": "https://www.rightnowai.co/docs/open-models",
-    "model_count": 9
+    "model_count": 5
   },
   "sagg": {
     "id": "sagg",
@@ -2679,6 +2679,17 @@
     "name": "Sarvam AI",
     "doc": "https://docs.sarvam.ai/api/token-factory/models",
     "model_count": 7
+  },
+  "saygm": {
+    "id": "saygm",
+    "env": [
+      "SAYGM_API_KEY"
+    ],
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.saygm.com/v1",
+    "name": "SayGM",
+    "doc": "https://saygm.com",
+    "model_count": 54
   },
   "scaleway": {
     "id": "scaleway",
@@ -3261,7 +3272,7 @@
     "api": "https://api.upstage.ai/v1/solar",
     "name": "Upstage",
     "doc": "https://console.upstage.ai/docs/capabilities/generate/chat",
-    "model_count": 2
+    "model_count": 3
   },
   "vancine": {
     "id": "vancine",
@@ -3303,7 +3314,7 @@
     "api": "https://inference.verda.com/v1",
     "name": "Verda",
     "doc": "https://docs.verda.com/inference/quickstart/",
-    "model_count": 2
+    "model_count": 3
   },
   "vispark": {
     "id": "vispark",
@@ -3467,7 +3478,7 @@
     "api": "https://token-plan-cn.xiaomimimo.com/v1",
     "name": "Xiaomi Token Plan (China)",
     "doc": "https://platform.xiaomimimo.com/#/docs",
-    "model_count": 2
+    "model_count": 3
   },
   "xiaomi-token-plan-sgp": {
     "id": "xiaomi-token-plan-sgp",
