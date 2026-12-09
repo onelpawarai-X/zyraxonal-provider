@@ -601,7 +601,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 27
+    "model_count": 26
   },
   "claudinio": {
     "id": "claudinio",
@@ -657,7 +657,7 @@
     "npm": "ai-gateway-provider",
     "name": "Cloudflare AI Gateway",
     "doc": "https://developers.cloudflare.com/ai-gateway/",
-    "model_count": 87
+    "model_count": 88
   },
   "cloudflare-workers-ai": {
     "id": "cloudflare-workers-ai",
@@ -701,7 +701,7 @@
     "api": "https://api.concentrate.ai/v1",
     "name": "Concentrate",
     "doc": "https://concentrate.ai/docs",
-    "model_count": 162
+    "model_count": 165
   },
   "confidential-ai": {
     "id": "confidential-ai",
@@ -899,7 +899,7 @@
     "api": "https://api.empiriolabs.ai/v1",
     "name": "EmpirioLabs AI",
     "doc": "https://docs.empiriolabs.ai",
-    "model_count": 68
+    "model_count": 69
   },
   "engy": {
     "id": "engy",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 223
+    "model_count": 222
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 524
+    "model_count": 522
   },
   "llmtr": {
     "id": "llmtr",
@@ -1825,7 +1825,7 @@
     "api": "https://api.meta.ai/v1",
     "name": "Meta",
     "doc": "https://dev.meta.ai/docs",
-    "model_count": 7
+    "model_count": 8
   },
   "minimax": {
     "id": "minimax",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 624
+    "model_count": 625
   },
   "nearai": {
     "id": "nearai",
@@ -2231,7 +2231,7 @@
     "api": "https://opencode.ai/inference/openai/v1",
     "name": "OpenCode",
     "doc": "https://opencode.ai/v2/docs/console/models/",
-    "model_count": 151
+    "model_count": 152
   },
   "opencode-go": {
     "id": "opencode-go",
@@ -2242,7 +2242,7 @@
     "api": "https://opencode.ai/inference/go/openai/v1",
     "name": "OpenCode Go",
     "doc": "https://opencode.ai/v2/docs/console/go/",
-    "model_count": 48
+    "model_count": 49
   },
   "openreason": {
     "id": "openreason",
@@ -2450,7 +2450,7 @@
     "api": "https://api.pinference.ai/api/v1",
     "name": "Prime Inference",
     "doc": "https://docs.primeintellect.ai/inference/overview",
-    "model_count": 78
+    "model_count": 76
   },
   "privatemode-ai": {
     "id": "privatemode-ai",
@@ -3064,7 +3064,7 @@
     "api": "https://tinker.thinkingmachines.dev/services/tinker-prod/anthropic/api/v1",
     "name": "Thinking Machines",
     "doc": "https://tinker-docs.thinkingmachines.ai/tinker/compatible-apis/anthropic/",
-    "model_count": 40
+    "model_count": 42
   },
   "tinfoil": {
     "id": "tinfoil",
@@ -3303,7 +3303,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 424
+    "model_count": 425
   },
   "verda": {
     "id": "verda",
@@ -3443,7 +3443,7 @@
       "XAI_API_KEY"
     ],
     "npm": "@ai-sdk/xai",
-    "name": "xAI",
+    "name": "SpaceXSI",
     "doc": "https://docs.x.ai/docs/models",
     "model_count": 11
   },
