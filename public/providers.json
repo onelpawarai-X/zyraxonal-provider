@@ -150,7 +150,7 @@
     "api": "https://api.aimlapi.com/v1",
     "name": "AI/ML API",
     "doc": "https://docs.aimlapi.com",
-    "model_count": 149
+    "model_count": 145
   },
   "ainetcafe": {
     "id": "ainetcafe",
@@ -194,7 +194,7 @@
     "api": "https://api.aixy-gateway.com/v1",
     "name": "Aixy",
     "doc": "https://docs.aixy-gateway.com/integrations/overview",
-    "model_count": 13
+    "model_count": 19
   },
   "aki-io": {
     "id": "aki-io",
@@ -284,7 +284,7 @@
     "npm": "@ai-sdk/amazon-bedrock",
     "name": "Amazon Bedrock",
     "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
-    "model_count": 218
+    "model_count": 221
   },
   "ambient": {
     "id": "ambient",
@@ -306,7 +306,7 @@
     "api": "https://developer.amd.com.cn/radeon/api/v1",
     "name": "AMD Token Factory (China)",
     "doc": "https://developer.amd.com.cn/radeon/tokenfactory",
-    "model_count": 11
+    "model_count": 12
   },
   "amd-tokenlab": {
     "id": "amd-tokenlab",
@@ -690,7 +690,7 @@
     "api": "https://api.commandcode.ai/provider/v1",
     "name": "CommandCode",
     "doc": "https://commandcode.ai/docs/provider",
-    "model_count": 91
+    "model_count": 93
   },
   "concentrate": {
     "id": "concentrate",
@@ -789,7 +789,7 @@
     "npm": "@ai-sdk/deepinfra",
     "name": "Deep Infra",
     "doc": "https://deepinfra.com/models",
-    "model_count": 82
+    "model_count": 79
   },
   "deepseek": {
     "id": "deepseek",
@@ -811,7 +811,7 @@
     "api": "https://inference.do-ai.run/v1",
     "name": "DigitalOcean",
     "doc": "https://docs.digitalocean.com/products/gradient-ai-platform/details/models/",
-    "model_count": 88
+    "model_count": 89
   },
   "dinference": {
     "id": "dinference",
@@ -888,7 +888,7 @@
     "api": "https://api.edenai.run/v3",
     "name": "Eden AI",
     "doc": "https://www.edenai.co/docs",
-    "model_count": 264
+    "model_count": 265
   },
   "empiriolabs": {
     "id": "empiriolabs",
@@ -1053,7 +1053,7 @@
     "api": "https://api.githubcopilot.com",
     "name": "GitHub Copilot",
     "doc": "https://docs.github.com/en/copilot",
-    "model_count": 33
+    "model_count": 34
   },
   "gitlab": {
     "id": "gitlab",
@@ -1506,7 +1506,7 @@
     "api": "https://kenari.id/v1",
     "name": "Kenari",
     "doc": "https://kenari.id/docs",
-    "model_count": 77
+    "model_count": 78
   },
   "kilo": {
     "id": "kilo",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 533
+    "model_count": 534
   },
   "llmtr": {
     "id": "llmtr",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 628
+    "model_count": 616
   },
   "nearai": {
     "id": "nearai",
@@ -2166,7 +2166,7 @@
     "api": "https://oathbreaker.ai/v1",
     "name": "Oathbreaker AI",
     "doc": "https://oathbreaker.ai/docs",
-    "model_count": 5
+    "model_count": 6
   },
   "obscurify": {
     "id": "obscurify",
@@ -2199,7 +2199,7 @@
     "api": "https://api.ofox.ai/v1",
     "name": "Ofox",
     "doc": "https://ofox.ai/docs",
-    "model_count": 103
+    "model_count": 104
   },
   "ollama-cloud": {
     "id": "ollama-cloud",
@@ -2220,7 +2220,7 @@
     "npm": "@ai-sdk/openai",
     "name": "OpenAI",
     "doc": "https://developers.openai.com/api/docs/models",
-    "model_count": 44
+    "model_count": 41
   },
   "opencode": {
     "id": "opencode",
@@ -2242,7 +2242,7 @@
     "api": "https://opencode.ai/inference/go/openai/v1",
     "name": "OpenCode Go",
     "doc": "https://opencode.ai/v2/docs/console/go/",
-    "model_count": 50
+    "model_count": 49
   },
   "openreason": {
     "id": "openreason",
@@ -2833,7 +2833,7 @@
     "api": "https://api.steadyrouter.com/v1",
     "name": "SteadyRouter",
     "doc": "https://www.steadyrouter.com/site/docs.html?utm_source=models.dev",
-    "model_count": 20
+    "model_count": 34
   },
   "stepfun": {
     "id": "stepfun",
@@ -2998,7 +2998,7 @@
     "api": "https://tokenhub.tencentmaas.com/plan/v3",
     "name": "Tencent Token Plan",
     "doc": "https://cloud.tencent.com/document/product/1823/130060",
-    "model_count": 24
+    "model_count": 22
   },
   "tencent-token-plan-intl": {
     "id": "tencent-token-plan-intl",
@@ -3020,7 +3020,7 @@
     "api": "https://tokenhub.tencentmaas.com/v1",
     "name": "Tencent TokenHub",
     "doc": "https://cloud.tencent.com/document/product/1823/130050",
-    "model_count": 34
+    "model_count": 33
   },
   "tensorx": {
     "id": "tensorx",
@@ -3206,7 +3206,7 @@
     "api": "https://api.code.umans.ai/v1",
     "name": "Umans AI",
     "doc": "https://app.umans.ai/offers/code/docs/orgs",
-    "model_count": 9
+    "model_count": 10
   },
   "umans-ai-coding-plan": {
     "id": "umans-ai-coding-plan",
@@ -3217,7 +3217,7 @@
     "api": "https://api.code.umans.ai/v1",
     "name": "Umans AI Coding Plan",
     "doc": "https://app.umans.ai/offers/code/docs",
-    "model_count": 10
+    "model_count": 11
   },
   "unbiased": {
     "id": "unbiased",
@@ -3544,7 +3544,7 @@
     "api": "https://api.z.ai/api/coding/paas/v4",
     "name": "Z.AI Coding Plan",
     "doc": "https://docs.z.ai/devpack/overview",
-    "model_count": 8
+    "model_count": 3
   },
   "zeldoc": {
     "id": "zeldoc",
