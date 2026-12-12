@@ -426,7 +426,7 @@
     "npm": "@ai-sdk/azure",
     "name": "Azure",
     "doc": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
-    "model_count": 101
+    "model_count": 98
   },
   "azure-cognitive-services": {
     "id": "azure-cognitive-services",
@@ -437,7 +437,7 @@
     "npm": "@ai-sdk/azure",
     "name": "Azure Cognitive Services",
     "doc": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
-    "model_count": 101
+    "model_count": 98
   },
   "bailing": {
     "id": "bailing",
@@ -601,7 +601,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 27
+    "model_count": 23
   },
   "claudinio": {
     "id": "claudinio",
@@ -657,7 +657,7 @@
     "npm": "ai-gateway-provider",
     "name": "Cloudflare AI Gateway",
     "doc": "https://developers.cloudflare.com/ai-gateway/",
-    "model_count": 88
+    "model_count": 89
   },
   "cloudflare-workers-ai": {
     "id": "cloudflare-workers-ai",
@@ -669,7 +669,7 @@
     "api": "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/ai/v1",
     "name": "Cloudflare Workers AI",
     "doc": "https://developers.cloudflare.com/workers-ai/models/",
-    "model_count": 18
+    "model_count": 19
   },
   "cohere": {
     "id": "cohere",
@@ -690,7 +690,7 @@
     "api": "https://api.commandcode.ai/provider/v1",
     "name": "CommandCode",
     "doc": "https://commandcode.ai/docs/provider",
-    "model_count": 90
+    "model_count": 91
   },
   "concentrate": {
     "id": "concentrate",
@@ -701,7 +701,7 @@
     "api": "https://api.concentrate.ai/v1",
     "name": "Concentrate",
     "doc": "https://concentrate.ai/docs",
-    "model_count": 164
+    "model_count": 165
   },
   "confidential-ai": {
     "id": "confidential-ai",
@@ -789,7 +789,7 @@
     "npm": "@ai-sdk/deepinfra",
     "name": "Deep Infra",
     "doc": "https://deepinfra.com/models",
-    "model_count": 81
+    "model_count": 82
   },
   "deepseek": {
     "id": "deepseek",
@@ -888,7 +888,7 @@
     "api": "https://api.edenai.run/v3",
     "name": "Eden AI",
     "doc": "https://www.edenai.co/docs",
-    "model_count": 263
+    "model_count": 264
   },
   "empiriolabs": {
     "id": "empiriolabs",
@@ -1506,7 +1506,7 @@
     "api": "https://kenari.id/v1",
     "name": "Kenari",
     "doc": "https://kenari.id/docs",
-    "model_count": 79
+    "model_count": 77
   },
   "kilo": {
     "id": "kilo",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 467
+    "model_count": 460
   },
   "kimchi": {
     "id": "kimchi",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 221
+    "model_count": 226
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 521
+    "model_count": 533
   },
   "llmtr": {
     "id": "llmtr",
@@ -1814,7 +1814,7 @@
     "api": "https://api-gateway.merge.dev/v1/ai-sdk",
     "name": "Merge Gateway",
     "doc": "https://docs.merge.dev/merge-gateway",
-    "model_count": 221
+    "model_count": 222
   },
   "meta": {
     "id": "meta",
@@ -2055,7 +2055,7 @@
     "api": "https://cloud-api.near.ai/v1",
     "name": "NEAR AI Cloud",
     "doc": "https://docs.near.ai/",
-    "model_count": 56
+    "model_count": 58
   },
   "nebius": {
     "id": "nebius",
@@ -2220,7 +2220,7 @@
     "npm": "@ai-sdk/openai",
     "name": "OpenAI",
     "doc": "https://developers.openai.com/api/docs/models",
-    "model_count": 43
+    "model_count": 44
   },
   "opencode": {
     "id": "opencode",
@@ -2231,7 +2231,7 @@
     "api": "https://opencode.ai/inference/openai/v1",
     "name": "OpenCode",
     "doc": "https://opencode.ai/v2/docs/console/models/",
-    "model_count": 153
+    "model_count": 154
   },
   "opencode-go": {
     "id": "opencode-go",
@@ -2242,7 +2242,7 @@
     "api": "https://opencode.ai/inference/go/openai/v1",
     "name": "OpenCode Go",
     "doc": "https://opencode.ai/v2/docs/console/go/",
-    "model_count": 49
+    "model_count": 50
   },
   "openreason": {
     "id": "openreason",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 370
+    "model_count": 366
   },
   "opper": {
     "id": "opper",
@@ -2559,7 +2559,7 @@
     "api": "https://router.requesty.ai/v1",
     "name": "Requesty",
     "doc": "https://www.requesty.ai/models",
-    "model_count": 212
+    "model_count": 213
   },
   "respan": {
     "id": "respan",
@@ -3075,7 +3075,7 @@
     "api": "https://tinker.thinkingmachines.dev/services/tinker-prod/anthropic/api/v1",
     "name": "Thinking Machines",
     "doc": "https://tinker-docs.thinkingmachines.ai/tinker/compatible-apis/anthropic/",
-    "model_count": 42
+    "model_count": 44
   },
   "tinfoil": {
     "id": "tinfoil",
@@ -3304,7 +3304,7 @@
     "npm": "venice-ai-sdk-provider",
     "name": "Venice AI",
     "doc": "https://docs.venice.ai",
-    "model_count": 128
+    "model_count": 129
   },
   "vercel": {
     "id": "vercel",
@@ -3314,7 +3314,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 425
+    "model_count": 422
   },
   "verda": {
     "id": "verda",
