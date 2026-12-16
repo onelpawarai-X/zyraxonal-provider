@@ -150,7 +150,7 @@
     "api": "https://api.aimlapi.com/v1",
     "name": "AI/ML API",
     "doc": "https://docs.aimlapi.com",
-    "model_count": 145
+    "model_count": 137
   },
   "ainetcafe": {
     "id": "ainetcafe",
@@ -194,7 +194,7 @@
     "api": "https://api.aixy-gateway.com/v1",
     "name": "Aixy",
     "doc": "https://docs.aixy-gateway.com/integrations/overview",
-    "model_count": 19
+    "model_count": 23
   },
   "aki-io": {
     "id": "aki-io",
@@ -227,7 +227,7 @@
     "api": "https://dashscope.aliyuncs.com/compatible-mode/v1",
     "name": "Alibaba (China)",
     "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
-    "model_count": 74
+    "model_count": 75
   },
   "alibaba-coding-plan": {
     "id": "alibaba-coding-plan",
@@ -306,7 +306,7 @@
     "api": "https://developer.amd.com.cn/radeon/api/v1",
     "name": "AMD Token Factory (China)",
     "doc": "https://developer.amd.com.cn/radeon/tokenfactory",
-    "model_count": 12
+    "model_count": 13
   },
   "amd-tokenlab": {
     "id": "amd-tokenlab",
@@ -426,7 +426,7 @@
     "npm": "@ai-sdk/azure",
     "name": "Azure",
     "doc": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
-    "model_count": 104
+    "model_count": 105
   },
   "azure-cognitive-services": {
     "id": "azure-cognitive-services",
@@ -437,7 +437,7 @@
     "npm": "@ai-sdk/azure",
     "name": "Azure Cognitive Services",
     "doc": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
-    "model_count": 104
+    "model_count": 105
   },
   "bailing": {
     "id": "bailing",
@@ -459,7 +459,7 @@
     "api": "https://inference.baseten.co/v1",
     "name": "Baseten",
     "doc": "https://docs.baseten.co/inference/model-apis/overview",
-    "model_count": 20
+    "model_count": 21
   },
   "bee": {
     "id": "bee",
@@ -645,7 +645,7 @@
     "api": "https://api-sherlock.cloudferro.com/openai/v1/",
     "name": "CloudFerro Sherlock",
     "doc": "https://docs.cloudferro.com/en/latest/sherlock/sherlock.html",
-    "model_count": 5
+    "model_count": 4
   },
   "cloudflare-ai-gateway": {
     "id": "cloudflare-ai-gateway",
@@ -734,7 +734,7 @@
     "api": "https://api.cortecs.ai/v1",
     "name": "Cortecs",
     "doc": "https://api.cortecs.ai/v1/models",
-    "model_count": 116
+    "model_count": 117
   },
   "crossmodel": {
     "id": "crossmodel",
@@ -779,7 +779,7 @@
     "api": "https://${DATABRICKS_HOST}/ai-gateway/mlflow/v1",
     "name": "Databricks",
     "doc": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
-    "model_count": 62
+    "model_count": 64
   },
   "deepinfra": {
     "id": "deepinfra",
@@ -888,7 +888,7 @@
     "api": "https://api.edenai.run/v3",
     "name": "Eden AI",
     "doc": "https://www.edenai.co/docs",
-    "model_count": 270
+    "model_count": 268
   },
   "empiriolabs": {
     "id": "empiriolabs",
@@ -899,7 +899,7 @@
     "api": "https://api.empiriolabs.ai/v1",
     "name": "EmpirioLabs AI",
     "doc": "https://docs.empiriolabs.ai",
-    "model_count": 71
+    "model_count": 72
   },
   "engy": {
     "id": "engy",
@@ -1143,7 +1143,7 @@
     "api": "https://api.greenpt.ai/v1",
     "name": "GreenPT",
     "doc": "https://docs.greenpt.ai",
-    "model_count": 43
+    "model_count": 44
   },
   "groq": {
     "id": "groq",
@@ -1506,7 +1506,7 @@
     "api": "https://kenari.id/v1",
     "name": "Kenari",
     "doc": "https://kenari.id/docs",
-    "model_count": 83
+    "model_count": 82
   },
   "kilo": {
     "id": "kilo",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 464
+    "model_count": 463
   },
   "kimchi": {
     "id": "kimchi",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 226
+    "model_count": 224
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 534
+    "model_count": 517
   },
   "llmtr": {
     "id": "llmtr",
@@ -1748,7 +1748,7 @@
     "api": "https://api.lyceum.technology/openai/v1",
     "name": "Lyceum",
     "doc": "https://docs.lyceum.technology/docs/inference/serverless",
-    "model_count": 9
+    "model_count": 11
   },
   "lynkr": {
     "id": "lynkr",
@@ -1792,7 +1792,7 @@
     "api": "https://api.melious.ai/v1",
     "name": "Melious",
     "doc": "https://melious.ai/docs/reference/models",
-    "model_count": 8
+    "model_count": 10
   },
   "meragpt": {
     "id": "meragpt",
@@ -1967,7 +1967,7 @@
     "api": "https://api.moneo.one/v1",
     "name": "Moneo",
     "doc": "https://moneo.one/api.html",
-    "model_count": 9
+    "model_count": 13
   },
   "moonshotai": {
     "id": "moonshotai",
@@ -2144,7 +2144,7 @@
     "api": "https://api.novita.ai/openai",
     "name": "Novita AI",
     "doc": "https://docs.novita.ai/guides/introduction",
-    "model_count": 76
+    "model_count": 77
   },
   "nvidia": {
     "id": "nvidia",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 370
+    "model_count": 371
   },
   "opper": {
     "id": "opper",
@@ -2461,7 +2461,7 @@
     "api": "http://localhost:8080/v1",
     "name": "Privatemode",
     "doc": "https://docs.privatemode.ai",
-    "model_count": 9
+    "model_count": 10
   },
   "proxystacks": {
     "id": "proxystacks",
@@ -2689,7 +2689,7 @@
     "api": "https://api.sarvam.ai/v2",
     "name": "Sarvam AI",
     "doc": "https://docs.sarvam.ai/api/token-factory/models",
-    "model_count": 7
+    "model_count": 9
   },
   "saygm": {
     "id": "saygm",
@@ -3031,7 +3031,7 @@
     "api": "https://api.tensorx.ai/v1",
     "name": "TensorX",
     "doc": "https://docs.tensorx.ai/",
-    "model_count": 27
+    "model_count": 28
   },
   "tenstorrent": {
     "id": "tenstorrent",
@@ -3064,7 +3064,7 @@
     "api": "https://api.therouter.ai/v1",
     "name": "TheRouter",
     "doc": "https://therouter.ai/docs/quickstart/",
-    "model_count": 1
+    "model_count": 2
   },
   "thinkingmachines": {
     "id": "thinkingmachines",
@@ -3086,7 +3086,7 @@
     "api": "https://inference.tinfoil.sh/v1",
     "name": "Tinfoil",
     "doc": "https://docs.tinfoil.sh",
-    "model_count": 9
+    "model_count": 10
   },
   "toapis": {
     "id": "toapis",
@@ -3314,7 +3314,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 425
+    "model_count": 423
   },
   "verda": {
     "id": "verda",
