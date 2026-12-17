@@ -227,7 +227,7 @@
     "api": "https://dashscope.aliyuncs.com/compatible-mode/v1",
     "name": "Alibaba (China)",
     "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
-    "model_count": 75
+    "model_count": 76
   },
   "alibaba-coding-plan": {
     "id": "alibaba-coding-plan",
@@ -284,7 +284,7 @@
     "npm": "@ai-sdk/amazon-bedrock",
     "name": "Amazon Bedrock",
     "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
-    "model_count": 221
+    "model_count": 222
   },
   "ambient": {
     "id": "ambient",
@@ -690,7 +690,7 @@
     "api": "https://api.commandcode.ai/provider/v1",
     "name": "CommandCode",
     "doc": "https://commandcode.ai/docs/provider",
-    "model_count": 93
+    "model_count": 91
   },
   "concentrate": {
     "id": "concentrate",
@@ -976,7 +976,7 @@
     "api": "https://api.fireworks.ai/inference/v1/",
     "name": "Fireworks AI",
     "doc": "https://docs.fireworks.ai/getting-started/introduction",
-    "model_count": 68
+    "model_count": 69
   },
   "fortytwo": {
     "id": "fortytwo",
@@ -1825,7 +1825,7 @@
     "api": "https://api.meta.ai/v1",
     "name": "Meta",
     "doc": "https://dev.meta.ai/docs",
-    "model_count": 8
+    "model_count": 6
   },
   "minimax": {
     "id": "minimax",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 606
+    "model_count": 602
   },
   "nearai": {
     "id": "nearai",
@@ -3009,7 +3009,7 @@
     "api": "https://tokenhub-intl.tencentcloudmaas.com/plan/v3",
     "name": "Tencent Token Plan (International)",
     "doc": "https://intl.cloud.tencent.com/document/product/1300/81315",
-    "model_count": 13
+    "model_count": 18
   },
   "tencent-tokenhub": {
     "id": "tencent-tokenhub",
