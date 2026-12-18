@@ -19,7 +19,7 @@
     "api": "https://routellm.abacus.ai/v1",
     "name": "Abacus",
     "doc": "https://abacus.ai/help/api",
-    "model_count": 79
+    "model_count": 81
   },
   "abliteratedllm": {
     "id": "abliteratedllm",
@@ -601,7 +601,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 25
+    "model_count": 24
   },
   "claudinio": {
     "id": "claudinio",
@@ -657,7 +657,7 @@
     "npm": "ai-gateway-provider",
     "name": "Cloudflare AI Gateway",
     "doc": "https://developers.cloudflare.com/ai-gateway/",
-    "model_count": 81
+    "model_count": 82
   },
   "cloudflare-workers-ai": {
     "id": "cloudflare-workers-ai",
@@ -888,7 +888,7 @@
     "api": "https://api.edenai.run/v3",
     "name": "Eden AI",
     "doc": "https://www.edenai.co/docs",
-    "model_count": 270
+    "model_count": 269
   },
   "empiriolabs": {
     "id": "empiriolabs",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 528
+    "model_count": 527
   },
   "llmtr": {
     "id": "llmtr",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 594
+    "model_count": 595
   },
   "nearai": {
     "id": "nearai",
@@ -2559,7 +2559,7 @@
     "api": "https://router.requesty.ai/v1",
     "name": "Requesty",
     "doc": "https://www.requesty.ai/models",
-    "model_count": 214
+    "model_count": 210
   },
   "respan": {
     "id": "respan",
@@ -2700,7 +2700,7 @@
     "api": "https://api.saygm.com/v1",
     "name": "SayGM",
     "doc": "https://saygm.com",
-    "model_count": 68
+    "model_count": 69
   },
   "scaleway": {
     "id": "scaleway",
@@ -3107,7 +3107,7 @@
     "npm": "@ai-sdk/togetherai",
     "name": "Together AI",
     "doc": "https://docs.together.ai/docs/serverless-models",
-    "model_count": 22
+    "model_count": 23
   },
   "tokengo": {
     "id": "tokengo",
@@ -3358,7 +3358,7 @@
     "api": "https://ark.cn-beijing.volces.com/api/v3",
     "name": "Volcengine Ark",
     "doc": "https://docs.volcengine.com/docs/ark/model-list?lang=zh",
-    "model_count": 22
+    "model_count": 24
   },
   "volcengine-coding-plan": {
     "id": "volcengine-coding-plan",
