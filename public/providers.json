@@ -19,7 +19,7 @@
     "api": "https://routellm.abacus.ai/v1",
     "name": "Abacus",
     "doc": "https://abacus.ai/help/api",
-    "model_count": 81
+    "model_count": 86
   },
   "abliteratedllm": {
     "id": "abliteratedllm",
@@ -657,7 +657,7 @@
     "npm": "ai-gateway-provider",
     "name": "Cloudflare AI Gateway",
     "doc": "https://developers.cloudflare.com/ai-gateway/",
-    "model_count": 82
+    "model_count": 83
   },
   "cloudflare-workers-ai": {
     "id": "cloudflare-workers-ai",
@@ -1053,7 +1053,7 @@
     "api": "https://api.githubcopilot.com",
     "name": "GitHub Copilot",
     "doc": "https://docs.github.com/en/copilot",
-    "model_count": 29
+    "model_count": 30
   },
   "gitlab": {
     "id": "gitlab",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 468
+    "model_count": 470
   },
   "kimchi": {
     "id": "kimchi",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 532
+    "model_count": 533
   },
   "llmtr": {
     "id": "llmtr",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 597
+    "model_count": 595
   },
   "nearai": {
     "id": "nearai",
@@ -2231,7 +2231,7 @@
     "api": "https://opencode.ai/inference/openai/v1",
     "name": "OpenCode",
     "doc": "https://opencode.ai/v2/docs/console/models/",
-    "model_count": 157
+    "model_count": 159
   },
   "opencode-go": {
     "id": "opencode-go",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 375
+    "model_count": 374
   },
   "opper": {
     "id": "opper",
@@ -2373,7 +2373,7 @@
     "api": "https://inference.phala.com/v1",
     "name": "Phala",
     "doc": "https://docs.phala.com/phala-cloud/confidential-ai/confidential-model/confidential-ai-api",
-    "model_count": 19
+    "model_count": 33
   },
   "phase": {
     "id": "phase",
@@ -3304,7 +3304,7 @@
     "npm": "venice-ai-sdk-provider",
     "name": "Venice AI",
     "doc": "https://docs.venice.ai",
-    "model_count": 133
+    "model_count": 132
   },
   "vercel": {
     "id": "vercel",
@@ -3424,7 +3424,7 @@
     "api": "https://api.inference.wandb.ai/v1",
     "name": "CoreWeave",
     "doc": "https://docs.coreweave.com/products/inference/serverless",
-    "model_count": 25
+    "model_count": 26
   },
   "watsonx": {
     "id": "watsonx",
