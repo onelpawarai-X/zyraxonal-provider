@@ -41,7 +41,7 @@
     "api": "https://api.abliteration.ai/v1",
     "name": "abliteration.ai",
     "doc": "https://docs.abliteration.ai/models",
-    "model_count": 4
+    "model_count": 5
   },
   "above": {
     "id": "above",
@@ -317,7 +317,7 @@
     "api": "https://api.tokenlab.amd.com/v1",
     "name": "AMD Token Lab (Global)",
     "doc": "https://notebooks.amd.com/tokenlab",
-    "model_count": 7
+    "model_count": 8
   },
   "anonrouter": {
     "id": "anonrouter",
@@ -426,7 +426,7 @@
     "npm": "@ai-sdk/azure",
     "name": "Azure",
     "doc": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
-    "model_count": 108
+    "model_count": 110
   },
   "azure-cognitive-services": {
     "id": "azure-cognitive-services",
@@ -437,7 +437,7 @@
     "npm": "@ai-sdk/azure",
     "name": "Azure Cognitive Services",
     "doc": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
-    "model_count": 108
+    "model_count": 110
   },
   "bailing": {
     "id": "bailing",
@@ -669,7 +669,7 @@
     "api": "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/ai/v1",
     "name": "Cloudflare Workers AI",
     "doc": "https://developers.cloudflare.com/workers-ai/models/",
-    "model_count": 19
+    "model_count": 18
   },
   "cohere": {
     "id": "cohere",
@@ -921,7 +921,7 @@
     "api": "https://api.entrim.ai/v1",
     "name": "Entrim",
     "doc": "https://docs.entrim.ai/model-api/",
-    "model_count": 4
+    "model_count": 9
   },
   "evroc": {
     "id": "evroc",
@@ -1153,7 +1153,7 @@
     "npm": "@ai-sdk/groq",
     "name": "Groq",
     "doc": "https://console.groq.com/docs/models",
-    "model_count": 13
+    "model_count": 11
   },
   "helicone": {
     "id": "helicone",
@@ -1318,7 +1318,7 @@
     "api": "https://infer.flow7.org/v1",
     "name": "Infer by Flow7",
     "doc": "https://infer.flow7.org/opencode",
-    "model_count": 10
+    "model_count": 27
   },
   "inferall": {
     "id": "inferall",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 471
+    "model_count": 468
   },
   "kimchi": {
     "id": "kimchi",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 231
+    "model_count": 232
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 533
+    "model_count": 537
   },
   "llmtr": {
     "id": "llmtr",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 596
+    "model_count": 594
   },
   "nearai": {
     "id": "nearai",
@@ -2155,7 +2155,7 @@
     "api": "https://integrate.api.nvidia.com/v1",
     "name": "Nvidia",
     "doc": "https://docs.api.nvidia.com/nim/",
-    "model_count": 28
+    "model_count": 23
   },
   "oathbreaker": {
     "id": "oathbreaker",
@@ -2472,7 +2472,7 @@
     "api": "https://proxystacks.com/v1",
     "name": "ProxyStacks Relay",
     "doc": "https://proxystacks.com/en/docs/opencode",
-    "model_count": 4
+    "model_count": 21
   },
   "qihang-ai": {
     "id": "qihang-ai",
@@ -3314,7 +3314,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 428
+    "model_count": 424
   },
   "verda": {
     "id": "verda",
