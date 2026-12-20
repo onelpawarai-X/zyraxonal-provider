@@ -779,7 +779,7 @@
     "api": "https://${DATABRICKS_HOST}/ai-gateway/mlflow/v1",
     "name": "Databricks",
     "doc": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
-    "model_count": 64
+    "model_count": 67
   },
   "deepinfra": {
     "id": "deepinfra",
@@ -1241,7 +1241,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 111
+    "model_count": 112
   },
   "humain": {
     "id": "humain",
@@ -1351,7 +1351,7 @@
     "api": "https://gateway.inference.coop/v1",
     "name": "Inference Cooperative",
     "doc": "https://inference.coop",
-    "model_count": 10
+    "model_count": 12
   },
   "inferenceapis": {
     "id": "inferenceapis",
@@ -1561,7 +1561,7 @@
     "api": "https://api.kitani.ai/v1",
     "name": "Kitani",
     "doc": "https://kitani.ai/docs",
-    "model_count": 9
+    "model_count": 4
   },
   "klavo": {
     "id": "klavo",
@@ -2011,7 +2011,7 @@
     "api": "https://api.munito.ai/inference/v1",
     "name": "Munito AI",
     "doc": "https://docs.munito.ai/models",
-    "model_count": 5
+    "model_count": 11
   },
   "munito-eu": {
     "id": "munito-eu",
@@ -2022,7 +2022,7 @@
     "api": "https://api.eu.munito.ai/inference/v1",
     "name": "Munito AI (EU)",
     "doc": "https://docs.munito.ai/regions",
-    "model_count": 4
+    "model_count": 11
   },
   "nan": {
     "id": "nan",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 595
+    "model_count": 593
   },
   "nearai": {
     "id": "nearai",
@@ -3184,7 +3184,7 @@
     "api": "https://api.trustedrouter.com/v1",
     "name": "TrustedRouter",
     "doc": "https://trustedrouter.com/docs",
-    "model_count": 7
+    "model_count": 214
   },
   "trustedtokens": {
     "id": "trustedtokens",
@@ -3195,7 +3195,7 @@
     "api": "https://api.trustedtokens.eu/v1",
     "name": "TrustedTokens",
     "doc": "https://trustedtokens.eu/docs",
-    "model_count": 10
+    "model_count": 14
   },
   "umans-ai": {
     "id": "umans-ai",
@@ -3261,7 +3261,7 @@
     "api": "https://api.unrestricted.sh/v1",
     "name": "Unrestricted",
     "doc": "https://unrestricted.sh/reference",
-    "model_count": 3
+    "model_count": 6
   },
   "uplinkswitch": {
     "id": "uplinkswitch",
@@ -3391,7 +3391,7 @@
     "api": "https://pass.wafer.ai/v1",
     "name": "Wafer",
     "doc": "https://docs.wafer.ai",
-    "model_count": 11
+    "model_count": 12
   },
   "wallaby": {
     "id": "wallaby",
