@@ -789,7 +789,7 @@
     "npm": "@ai-sdk/deepinfra",
     "name": "Deep Infra",
     "doc": "https://deepinfra.com/models",
-    "model_count": 81
+    "model_count": 79
   },
   "deepseek": {
     "id": "deepseek",
@@ -1241,7 +1241,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 113
+    "model_count": 111
   },
   "humain": {
     "id": "humain",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 540
+    "model_count": 545
   },
   "llmtr": {
     "id": "llmtr",
@@ -3304,7 +3304,7 @@
     "npm": "venice-ai-sdk-provider",
     "name": "Venice AI",
     "doc": "https://docs.venice.ai",
-    "model_count": 132
+    "model_count": 135
   },
   "vercel": {
     "id": "vercel",
