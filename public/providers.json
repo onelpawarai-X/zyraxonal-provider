@@ -734,7 +734,7 @@
     "api": "https://api.cortecs.ai/v1",
     "name": "Cortecs",
     "doc": "https://api.cortecs.ai/v1/models",
-    "model_count": 115
+    "model_count": 117
   },
   "crossmodel": {
     "id": "crossmodel",
@@ -789,7 +789,7 @@
     "npm": "@ai-sdk/deepinfra",
     "name": "Deep Infra",
     "doc": "https://deepinfra.com/models",
-    "model_count": 80
+    "model_count": 81
   },
   "deepseek": {
     "id": "deepseek",
@@ -976,7 +976,7 @@
     "api": "https://api.fireworks.ai/inference/v1/",
     "name": "Fireworks AI",
     "doc": "https://docs.fireworks.ai/getting-started/introduction",
-    "model_count": 72
+    "model_count": 73
   },
   "fortytwo": {
     "id": "fortytwo",
@@ -1241,7 +1241,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 112
+    "model_count": 113
   },
   "humain": {
     "id": "humain",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 232
+    "model_count": 233
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 537
+    "model_count": 540
   },
   "llmtr": {
     "id": "llmtr",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 594
+    "model_count": 595
   },
   "nearai": {
     "id": "nearai",
@@ -2231,7 +2231,7 @@
     "api": "https://opencode.ai/inference/openai/v1",
     "name": "OpenCode",
     "doc": "https://opencode.ai/v2/docs/console/models/",
-    "model_count": 159
+    "model_count": 162
   },
   "opencode-go": {
     "id": "opencode-go",
@@ -2242,7 +2242,7 @@
     "api": "https://opencode.ai/inference/go/openai/v1",
     "name": "OpenCode Go",
     "doc": "https://opencode.ai/v2/docs/console/go/",
-    "model_count": 51
+    "model_count": 53
   },
   "openreason": {
     "id": "openreason",
