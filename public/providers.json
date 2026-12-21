@@ -921,7 +921,7 @@
     "api": "https://api.entrim.ai/v1",
     "name": "Entrim",
     "doc": "https://docs.entrim.ai/model-api/",
-    "model_count": 9
+    "model_count": 8
   },
   "evroc": {
     "id": "evroc",
