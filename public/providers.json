@@ -284,7 +284,7 @@
     "npm": "@ai-sdk/amazon-bedrock",
     "name": "Amazon Bedrock",
     "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
-    "model_count": 222
+    "model_count": 227
   },
   "ambient": {
     "id": "ambient",
@@ -657,7 +657,7 @@
     "npm": "ai-gateway-provider",
     "name": "Cloudflare AI Gateway",
     "doc": "https://developers.cloudflare.com/ai-gateway/",
-    "model_count": 85
+    "model_count": 84
   },
   "cloudflare-workers-ai": {
     "id": "cloudflare-workers-ai",
@@ -669,7 +669,7 @@
     "api": "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/ai/v1",
     "name": "Cloudflare Workers AI",
     "doc": "https://developers.cloudflare.com/workers-ai/models/",
-    "model_count": 18
+    "model_count": 19
   },
   "cohere": {
     "id": "cohere",
@@ -701,7 +701,7 @@
     "api": "https://api.concentrate.ai/v1",
     "name": "Concentrate",
     "doc": "https://concentrate.ai/docs",
-    "model_count": 169
+    "model_count": 173
   },
   "confidential-ai": {
     "id": "confidential-ai",
@@ -734,7 +734,7 @@
     "api": "https://api.cortecs.ai/v1",
     "name": "Cortecs",
     "doc": "https://api.cortecs.ai/v1/models",
-    "model_count": 117
+    "model_count": 116
   },
   "crossmodel": {
     "id": "crossmodel",
@@ -779,7 +779,7 @@
     "api": "https://${DATABRICKS_HOST}/ai-gateway/mlflow/v1",
     "name": "Databricks",
     "doc": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
-    "model_count": 67
+    "model_count": 69
   },
   "deepinfra": {
     "id": "deepinfra",
@@ -888,7 +888,7 @@
     "api": "https://api.edenai.run/v3",
     "name": "Eden AI",
     "doc": "https://www.edenai.co/docs",
-    "model_count": 273
+    "model_count": 274
   },
   "empiriolabs": {
     "id": "empiriolabs",
@@ -954,7 +954,7 @@
     "api": "https://go.fastrouter.ai/api/v1",
     "name": "FastRouter",
     "doc": "https://fastrouter.ai/models",
-    "model_count": 72
+    "model_count": 74
   },
   "fiftyx": {
     "id": "fiftyx",
@@ -1020,7 +1020,7 @@
     "api": "https://api.friendli.ai/serverless/v1",
     "name": "Friendli",
     "doc": "https://friendli.ai/docs/guides/serverless_endpoints/introduction",
-    "model_count": 5
+    "model_count": 6
   },
   "frogbot": {
     "id": "frogbot",
@@ -1318,7 +1318,7 @@
     "api": "https://infer.flow7.org/v1",
     "name": "Infer by Flow7",
     "doc": "https://infer.flow7.org/opencode",
-    "model_count": 27
+    "model_count": 29
   },
   "inferall": {
     "id": "inferall",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 473
+    "model_count": 476
   },
   "kimchi": {
     "id": "kimchi",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 567
+    "model_count": 568
   },
   "llmtr": {
     "id": "llmtr",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 593
+    "model_count": 594
   },
   "nearai": {
     "id": "nearai",
@@ -2242,7 +2242,7 @@
     "api": "https://opencode.ai/inference/go/openai/v1",
     "name": "OpenCode Go",
     "doc": "https://opencode.ai/v2/docs/console/go/",
-    "model_count": 53
+    "model_count": 54
   },
   "openreason": {
     "id": "openreason",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 383
+    "model_count": 384
   },
   "opper": {
     "id": "opper",
@@ -2700,7 +2700,7 @@
     "api": "https://api.saygm.com/v1",
     "name": "SayGM",
     "doc": "https://saygm.com",
-    "model_count": 69
+    "model_count": 73
   },
   "scaleway": {
     "id": "scaleway",
@@ -2877,7 +2877,7 @@
     "api": "https://api.stepfun.com/step_plan/v1",
     "name": "StepFun Step Plan (China)",
     "doc": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
-    "model_count": 6
+    "model_count": 5
   },
   "stepping-stone": {
     "id": "stepping-stone",
