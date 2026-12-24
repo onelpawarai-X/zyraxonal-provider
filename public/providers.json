@@ -118,7 +118,7 @@
     "api": "https://api.aiand.com/v1",
     "name": "ai&",
     "doc": "https://docs.aiand.com/",
-    "model_count": 12
+    "model_count": 13
   },
   "aigrow": {
     "id": "aigrow",
@@ -284,7 +284,7 @@
     "npm": "@ai-sdk/amazon-bedrock",
     "name": "Amazon Bedrock",
     "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
-    "model_count": 227
+    "model_count": 228
   },
   "ambient": {
     "id": "ambient",
@@ -734,7 +734,7 @@
     "api": "https://api.cortecs.ai/v1",
     "name": "Cortecs",
     "doc": "https://api.cortecs.ai/v1/models",
-    "model_count": 114
+    "model_count": 115
   },
   "crossmodel": {
     "id": "crossmodel",
@@ -779,7 +779,7 @@
     "api": "https://${DATABRICKS_HOST}/ai-gateway/mlflow/v1",
     "name": "Databricks",
     "doc": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
-    "model_count": 69
+    "model_count": 70
   },
   "deepinfra": {
     "id": "deepinfra",
@@ -789,7 +789,7 @@
     "npm": "@ai-sdk/deepinfra",
     "name": "Deep Infra",
     "doc": "https://deepinfra.com/models",
-    "model_count": 79
+    "model_count": 81
   },
   "deepseek": {
     "id": "deepseek",
@@ -910,7 +910,7 @@
     "api": "https://api.engy.ai/v1",
     "name": "engy",
     "doc": "https://engy.ai/pricing",
-    "model_count": 13
+    "model_count": 14
   },
   "entrim": {
     "id": "entrim",
@@ -1020,7 +1020,7 @@
     "api": "https://api.friendli.ai/serverless/v1",
     "name": "Friendli",
     "doc": "https://friendli.ai/docs/guides/serverless_endpoints/introduction",
-    "model_count": 6
+    "model_count": 5
   },
   "frogbot": {
     "id": "frogbot",
@@ -1241,7 +1241,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 114
+    "model_count": 115
   },
   "humain": {
     "id": "humain",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 574
+    "model_count": 576
   },
   "llmtr": {
     "id": "llmtr",
@@ -2199,7 +2199,7 @@
     "api": "https://api.ofox.ai/v1",
     "name": "Ofox",
     "doc": "https://ofox.ai/docs",
-    "model_count": 106
+    "model_count": 107
   },
   "ollama-cloud": {
     "id": "ollama-cloud",
@@ -2855,7 +2855,7 @@
     "api": "https://api.stepfun.ai/v1",
     "name": "StepFun (Global)",
     "doc": "https://platform.stepfun.ai/docs/en/overview/concept",
-    "model_count": 10
+    "model_count": 11
   },
   "stepfun-ai-step-plan": {
     "id": "stepfun-ai-step-plan",
@@ -2866,7 +2866,7 @@
     "api": "https://api.stepfun.ai/step_plan/v1",
     "name": "StepFun Step Plan (Global)",
     "doc": "https://platform.stepfun.ai/docs/en/step-plan/integrations/reasoning-api",
-    "model_count": 4
+    "model_count": 5
   },
   "stepfun-step-plan": {
     "id": "stepfun-step-plan",
