@@ -943,7 +943,7 @@
     "api": "https://api.ezkielyna.store/v1",
     "name": "Ezkielyna",
     "doc": "https://ezkielyna.store/models",
-    "model_count": 12
+    "model_count": 16
   },
   "fastrouter": {
     "id": "fastrouter",
@@ -987,7 +987,7 @@
     "api": "https://api.fortytwo.network/v1",
     "name": "Fortytwo",
     "doc": "https://docs.fortytwo.network/docs/models",
-    "model_count": 2
+    "model_count": 4
   },
   "freemodel": {
     "id": "freemodel",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 474
+    "model_count": 475
   },
   "kimchi": {
     "id": "kimchi",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 594
+    "model_count": 596
   },
   "nearai": {
     "id": "nearai",
@@ -2166,7 +2166,7 @@
     "api": "https://oathbreaker.ai/v1",
     "name": "Oathbreaker AI",
     "doc": "https://oathbreaker.ai/docs",
-    "model_count": 7
+    "model_count": 8
   },
   "obscurify": {
     "id": "obscurify",
