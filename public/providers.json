@@ -216,7 +216,7 @@
     "api": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
     "name": "Alibaba",
     "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
-    "model_count": 51
+    "model_count": 53
   },
   "alibaba-cn": {
     "id": "alibaba-cn",
@@ -536,7 +536,7 @@
     "api": "https://ark.ap-southeast.bytepluses.com/api/v3",
     "name": "BytePlus ModelArk",
     "doc": "https://docs.byteplus.com/en/docs/ModelArk/1529329",
-    "model_count": 14
+    "model_count": 17
   },
   "cedarllm": {
     "id": "cedarllm",
@@ -601,7 +601,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 25
+    "model_count": 32
   },
   "claudinio": {
     "id": "claudinio",
@@ -745,7 +745,7 @@
     "api": "https://api.crossmodel.ai/v1",
     "name": "CrossModel",
     "doc": "https://www.crossmodel.ai/docs",
-    "model_count": 60
+    "model_count": 59
   },
   "crusoe": {
     "id": "crusoe",
@@ -789,7 +789,7 @@
     "npm": "@ai-sdk/deepinfra",
     "name": "Deep Infra",
     "doc": "https://deepinfra.com/models",
-    "model_count": 81
+    "model_count": 80
   },
   "deepseek": {
     "id": "deepseek",
@@ -976,7 +976,7 @@
     "api": "https://api.fireworks.ai/inference/v1/",
     "name": "Fireworks AI",
     "doc": "https://docs.fireworks.ai/getting-started/introduction",
-    "model_count": 74
+    "model_count": 75
   },
   "fortytwo": {
     "id": "fortytwo",
@@ -1241,7 +1241,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 115
+    "model_count": 112
   },
   "humain": {
     "id": "humain",
@@ -1318,7 +1318,7 @@
     "api": "https://infer.flow7.org/v1",
     "name": "Infer by Flow7",
     "doc": "https://infer.flow7.org/opencode",
-    "model_count": 29
+    "model_count": 30
   },
   "inferall": {
     "id": "inferall",
@@ -1506,7 +1506,7 @@
     "api": "https://kenari.id/v1",
     "name": "Kenari",
     "doc": "https://kenari.id/docs",
-    "model_count": 83
+    "model_count": 85
   },
   "kilo": {
     "id": "kilo",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 577
+    "model_count": 581
   },
   "llmtr": {
     "id": "llmtr",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 592
+    "model_count": 594
   },
   "nearai": {
     "id": "nearai",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 381
+    "model_count": 382
   },
   "opper": {
     "id": "opper",
@@ -3314,7 +3314,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 430
+    "model_count": 431
   },
   "verda": {
     "id": "verda",
