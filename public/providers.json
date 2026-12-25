@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 590
+    "model_count": 592
   },
   "nearai": {
     "id": "nearai",
@@ -2231,7 +2231,7 @@
     "api": "https://opencode.ai/inference/openai/v1",
     "name": "OpenCode",
     "doc": "https://opencode.ai/v2/docs/console/models/",
-    "model_count": 164
+    "model_count": 166
   },
   "opencode-go": {
     "id": "opencode-go",
