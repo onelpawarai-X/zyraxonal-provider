@@ -976,7 +976,7 @@
     "api": "https://api.fireworks.ai/inference/v1/",
     "name": "Fireworks AI",
     "doc": "https://docs.fireworks.ai/getting-started/introduction",
-    "model_count": 73
+    "model_count": 74
   },
   "fortytwo": {
     "id": "fortytwo",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 475
+    "model_count": 474
   },
   "kimchi": {
     "id": "kimchi",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 240
+    "model_count": 241
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -2000,7 +2000,7 @@
     "api": "https://api.morphllm.com/v1",
     "name": "Morph",
     "doc": "https://docs.morphllm.com",
-    "model_count": 15
+    "model_count": 16
   },
   "munito": {
     "id": "munito",
@@ -3184,7 +3184,7 @@
     "api": "https://api.trustedrouter.com/v1",
     "name": "TrustedRouter",
     "doc": "https://trustedrouter.com/docs",
-    "model_count": 242
+    "model_count": 243
   },
   "trustedtokens": {
     "id": "trustedtokens",
@@ -3314,7 +3314,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 432
+    "model_count": 430
   },
   "verda": {
     "id": "verda",
@@ -3391,7 +3391,7 @@
     "api": "https://pass.wafer.ai/v1",
     "name": "Wafer",
     "doc": "https://docs.wafer.ai",
-    "model_count": 14
+    "model_count": 16
   },
   "wallaby": {
     "id": "wallaby",
