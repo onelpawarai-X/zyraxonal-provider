@@ -789,7 +789,7 @@
     "npm": "@ai-sdk/deepinfra",
     "name": "Deep Infra",
     "doc": "https://deepinfra.com/models",
-    "model_count": 80
+    "model_count": 81
   },
   "deepseek": {
     "id": "deepseek",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 476
+    "model_count": 480
   },
   "kimchi": {
     "id": "kimchi",
@@ -1748,7 +1748,7 @@
     "api": "https://api.lyceum.technology/openai/v1",
     "name": "Lyceum",
     "doc": "https://docs.lyceum.technology/docs/inference/serverless",
-    "model_count": 11
+    "model_count": 12
   },
   "lynkr": {
     "id": "lynkr",
@@ -1945,7 +1945,7 @@
     "api": "https://api-inference.modelscope.cn/v1",
     "name": "ModelScope",
     "doc": "https://modelscope.cn/docs/model-service/API-Inference/intro",
-    "model_count": 11
+    "model_count": 5
   },
   "modular": {
     "id": "modular",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 599
+    "model_count": 604
   },
   "nearai": {
     "id": "nearai",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 383
+    "model_count": 387
   },
   "opper": {
     "id": "opper",
@@ -3206,7 +3206,7 @@
     "api": "https://api.code.umans.ai/v1",
     "name": "Umans AI",
     "doc": "https://app.umans.ai/offers/code/docs/orgs",
-    "model_count": 10
+    "model_count": 11
   },
   "umans-ai-coding-plan": {
     "id": "umans-ai-coding-plan",
@@ -3217,7 +3217,7 @@
     "api": "https://api.code.umans.ai/v1",
     "name": "Umans AI Coding Plan",
     "doc": "https://app.umans.ai/offers/code/docs",
-    "model_count": 11
+    "model_count": 12
   },
   "unbiased": {
     "id": "unbiased",
