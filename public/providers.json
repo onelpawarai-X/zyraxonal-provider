@@ -3304,7 +3304,7 @@
     "npm": "venice-ai-sdk-provider",
     "name": "Venice AI",
     "doc": "https://docs.venice.ai",
-    "model_count": 138
+    "model_count": 139
   },
   "vercel": {
     "id": "vercel",
