@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 596
+    "model_count": 599
   },
   "nearai": {
     "id": "nearai",
@@ -3184,7 +3184,7 @@
     "api": "https://api.trustedrouter.com/v1",
     "name": "TrustedRouter",
     "doc": "https://trustedrouter.com/docs",
-    "model_count": 243
+    "model_count": 245
   },
   "trustedtokens": {
     "id": "trustedtokens",
