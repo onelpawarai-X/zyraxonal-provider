@@ -601,7 +601,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 34
+    "model_count": 41
   },
   "claudinio": {
     "id": "claudinio",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 480
+    "model_count": 481
   },
   "kimchi": {
     "id": "kimchi",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 604
+    "model_count": 605
   },
   "nearai": {
     "id": "nearai",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 387
+    "model_count": 388
   },
   "opper": {
     "id": "opper",
@@ -2286,7 +2286,7 @@
     "api": "https://api.orcarouter.ai/v1",
     "name": "OrcaRouter",
     "doc": "https://docs.orcarouter.ai",
-    "model_count": 143
+    "model_count": 144
   },
   "outerlabs": {
     "id": "outerlabs",
@@ -3184,7 +3184,7 @@
     "api": "https://api.trustedrouter.com/v1",
     "name": "TrustedRouter",
     "doc": "https://trustedrouter.com/docs",
-    "model_count": 245
+    "model_count": 246
   },
   "trustedtokens": {
     "id": "trustedtokens",
