@@ -139,7 +139,7 @@
     "npm": "@aihubmix/ai-sdk-provider",
     "name": "AIHubMix",
     "doc": "https://docs.aihubmix.com",
-    "model_count": 151
+    "model_count": 152
   },
   "aimlapi": {
     "id": "aimlapi",
