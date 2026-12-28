@@ -9,7 +9,7 @@
 
 ## 🌐 Ecosystem & Official Links
 
-- **Website:** [zyraxonai.lovable.app](https://zyraxonai.lovable.app)
+- **Website:** [zyraxonaix.lovable.app](https://zyraxonaix.lovable.app)
 - **Cloud Agent:** [zyraxon-pro-x.lovable.app](https://zyraxon-pro-x.lovable.app)
 - **Portfolio:** [onelpawarai.lovable.app](https://onelpawarai.lovable.app)
 - **Access Codes:** [ZYRAXON Group](https://zyraxon-group-x.lovable.app)
@@ -48,9 +48,9 @@ Models list under the `ZYRAXON` lab, and the logo is our own mark.
 | `zyraxon-quantum` | ZYRAXON Quantum | 1,000,000 | 131,072 | text · image |
 | `zyraxon-genesis` | ZYRAXON Genesis | 200,000 | 32,000 | text · image · audio · video |
 
-- **API endpoint:** `https://zyraxonai.lovable.app/api/public/zyraxon/v1`
-- **Documentation:** [Provider guide](https://zyraxonai.lovable.app/docs/provider-overview)
-- **Model catalogue:** `https://zyraxonai.lovable.app/api/public/zyraxon/v1/models`
+- **API endpoint:** `https://zyraxonaix.lovable.app/api/public/zyraxon/v1`
+- **Documentation:** [Provider guide](https://zyraxonaix.lovable.app/docs/provider-overview)
+- **Model catalogue:** `https://zyraxonaix.lovable.app/api/public/zyraxon/v1/models`
 - **Environment variable:** `ZYRAXON_API_KEY`
 - **SDK package:** `@ai-sdk/openai-compatible`
 
@@ -58,7 +58,7 @@ Models list under the `ZYRAXON` lab, and the logo is our own mark.
 import OpenAI from "openai";
 
 const client = new OpenAI({
-  baseURL: "https://zyraxonai.lovable.app/api/public/zyraxon/v1",
+  baseURL: "https://zyraxonaix.lovable.app/api/public/zyraxon/v1",
   apiKey: process.env.ZYRAXON_API_KEY,
 });
 

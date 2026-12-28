@@ -15,7 +15,7 @@ type Row = { id: string; name: string; model?: Model; provider?: Provider; lab?:
 const logoMap: Record<string, string> = logos
 const links = {
   github: 'https://github.com/onelpawarai-X/ZYRAXON-AI',
-  website: 'https://zyraxonai.lovable.app',
+  website: 'https://zyraxonaix.lovable.app',
   agent: 'https://zyraxon-pro-x.lovable.app',
   portfolio: 'https://onelpawarai.lovable.app',
   youtube: 'https://www.youtube.com/@ZYRAXONAI',
