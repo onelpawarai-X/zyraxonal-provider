@@ -701,7 +701,7 @@
     "api": "https://api.concentrate.ai/v1",
     "name": "Concentrate",
     "doc": "https://concentrate.ai/docs",
-    "model_count": 173
+    "model_count": 172
   },
   "confidential-ai": {
     "id": "confidential-ai",
@@ -921,7 +921,7 @@
     "api": "https://api.entrim.ai/v1",
     "name": "Entrim",
     "doc": "https://docs.entrim.ai/model-api/",
-    "model_count": 8
+    "model_count": 6
   },
   "evroc": {
     "id": "evroc",
@@ -1020,7 +1020,7 @@
     "api": "https://api.friendli.ai/serverless/v1",
     "name": "Friendli",
     "doc": "https://friendli.ai/docs/guides/serverless_endpoints/introduction",
-    "model_count": 5
+    "model_count": 4
   },
   "frogbot": {
     "id": "frogbot",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 605
+    "model_count": 604
   },
   "nearai": {
     "id": "nearai",
@@ -3304,7 +3304,7 @@
     "npm": "venice-ai-sdk-provider",
     "name": "Venice AI",
     "doc": "https://docs.venice.ai",
-    "model_count": 139
+    "model_count": 138
   },
   "vercel": {
     "id": "vercel",
