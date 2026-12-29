@@ -486,7 +486,7 @@ export function Directory({ view }: { view: View }) {
 
       <footer className="directory-footer">
         <div>
-          <span className="footer-brand">ZYRAXON AI</span>
+          <span className="footer-brand">ZYRAXON AI Ltd.</span>
           <span className="mx-2">/</span> By onelpawarai <span className="mx-2">·</span> Bangladesh, operating globally
         </div>
         <div className="footer-links">
@@ -670,6 +670,7 @@ export function Directory({ view }: { view: View }) {
               <img src={brand.url} alt="ZYRAXON AI" className="brand-logo" />
               <dl className="about-list">
                 <dt>Author</dt><dd>onelpawarai</dd>
+                <dt>Company</dt><dd>ZYRAXON AI Ltd., Bangladesh</dd>
                 <dt>Based in</dt><dd>Bangladesh · operating globally</dd>
                 <dt>Email</dt><dd><a href="mailto:sayidilxs@gmail.com">sayidilxs@gmail.com</a></dd>
                 {(['website', 'agent', 'portfolio', 'youtube', 'facebook', 'group'] as const).map(k => (
