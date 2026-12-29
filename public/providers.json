@@ -19,7 +19,7 @@
     "api": "https://routellm.abacus.ai/v1",
     "name": "Abacus",
     "doc": "https://abacus.ai/help/api",
-    "model_count": 89
+    "model_count": 90
   },
   "abliteratedllm": {
     "id": "abliteratedllm",
@@ -921,7 +921,7 @@
     "api": "https://api.entrim.ai/v1",
     "name": "Entrim",
     "doc": "https://docs.entrim.ai/model-api/",
-    "model_count": 6
+    "model_count": 7
   },
   "evroc": {
     "id": "evroc",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 584
+    "model_count": 588
   },
   "llmtr": {
     "id": "llmtr",
@@ -3304,7 +3304,7 @@
     "npm": "venice-ai-sdk-provider",
     "name": "Venice AI",
     "doc": "https://docs.venice.ai",
-    "model_count": 138
+    "model_count": 137
   },
   "vercel": {
     "id": "vercel",
@@ -3424,7 +3424,7 @@
     "api": "https://api.inference.wandb.ai/v1",
     "name": "CoreWeave",
     "doc": "https://docs.coreweave.com/products/inference/serverless",
-    "model_count": 24
+    "model_count": 25
   },
   "watsonx": {
     "id": "watsonx",
