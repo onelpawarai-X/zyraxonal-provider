@@ -139,7 +139,7 @@
     "npm": "@aihubmix/ai-sdk-provider",
     "name": "AIHubMix",
     "doc": "https://docs.aihubmix.com",
-    "model_count": 152
+    "model_count": 156
   },
   "aimlapi": {
     "id": "aimlapi",
@@ -976,7 +976,7 @@
     "api": "https://api.fireworks.ai/inference/v1/",
     "name": "Fireworks AI",
     "doc": "https://docs.fireworks.ai/getting-started/introduction",
-    "model_count": 75
+    "model_count": 76
   },
   "fortytwo": {
     "id": "fortytwo",
@@ -1109,7 +1109,7 @@
     "npm": "@ai-sdk/google-vertex",
     "name": "Vertex",
     "doc": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
-    "model_count": 52
+    "model_count": 53
   },
   "google-vertex-anthropic": {
     "id": "google-vertex-anthropic",
@@ -1241,7 +1241,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 112
+    "model_count": 111
   },
   "humain": {
     "id": "humain",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 480
+    "model_count": 477
   },
   "kimchi": {
     "id": "kimchi",
@@ -1638,7 +1638,7 @@
     "api": "https://router.inference.ai.exchange/v1",
     "name": "Architect Inference",
     "doc": "https://liquidinference.ai/docs",
-    "model_count": 12
+    "model_count": 13
   },
   "lithosai": {
     "id": "lithosai",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 242
+    "model_count": 243
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 582
+    "model_count": 584
   },
   "llmtr": {
     "id": "llmtr",
@@ -1978,7 +1978,7 @@
     "api": "https://api.moonshot.ai/v1",
     "name": "Moonshot AI",
     "doc": "https://platform.kimi.ai/docs/api/chat",
-    "model_count": 6
+    "model_count": 7
   },
   "moonshotai-cn": {
     "id": "moonshotai-cn",
@@ -1989,7 +1989,7 @@
     "api": "https://api.moonshot.cn/v1",
     "name": "Moonshot AI (China)",
     "doc": "https://platform.kimi.com/docs/api/chat",
-    "model_count": 6
+    "model_count": 7
   },
   "morph": {
     "id": "morph",
@@ -2144,7 +2144,7 @@
     "api": "https://api.novita.ai/openai",
     "name": "Novita AI",
     "doc": "https://docs.novita.ai/guides/introduction",
-    "model_count": 77
+    "model_count": 78
   },
   "nvidia": {
     "id": "nvidia",
@@ -2199,7 +2199,7 @@
     "api": "https://api.ofox.ai/v1",
     "name": "Ofox",
     "doc": "https://ofox.ai/docs",
-    "model_count": 107
+    "model_count": 109
   },
   "ollama-cloud": {
     "id": "ollama-cloud",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 388
+    "model_count": 384
   },
   "opper": {
     "id": "opper",
@@ -2866,7 +2866,7 @@
     "api": "https://api.stepfun.ai/step_plan/v1",
     "name": "StepFun Step Plan (Global)",
     "doc": "https://platform.stepfun.ai/docs/en/step-plan/integrations/reasoning-api",
-    "model_count": 5
+    "model_count": 6
   },
   "stepfun-step-plan": {
     "id": "stepfun-step-plan",
@@ -2877,7 +2877,7 @@
     "api": "https://api.stepfun.com/step_plan/v1",
     "name": "StepFun Step Plan (China)",
     "doc": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
-    "model_count": 6
+    "model_count": 7
   },
   "stepping-stone": {
     "id": "stepping-stone",
