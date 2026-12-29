@@ -129,7 +129,7 @@
     "api": "https://aigrow.gg/v1",
     "name": "AIGROW",
     "doc": "https://aigrow.gg/ai-api/guide",
-    "model_count": 19
+    "model_count": 27
   },
   "aihubmix": {
     "id": "aihubmix",
@@ -139,7 +139,7 @@
     "npm": "@aihubmix/ai-sdk-provider",
     "name": "AIHubMix",
     "doc": "https://docs.aihubmix.com",
-    "model_count": 156
+    "model_count": 158
   },
   "aimlapi": {
     "id": "aimlapi",
@@ -1053,7 +1053,7 @@
     "api": "https://api.githubcopilot.com",
     "name": "GitHub Copilot",
     "doc": "https://docs.github.com/en/copilot",
-    "model_count": 32
+    "model_count": 31
   },
   "gitlab": {
     "id": "gitlab",
@@ -1175,7 +1175,7 @@
     "api": "https://inference.hetzner.com/v1",
     "name": "Hetzner",
     "doc": "https://docs.hetzner.com/ai/inference-api/overview",
-    "model_count": 4
+    "model_count": 5
   },
   "hopper": {
     "id": "hopper",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 243
+    "model_count": 245
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 605
+    "model_count": 604
   },
   "nearai": {
     "id": "nearai",
@@ -2166,7 +2166,7 @@
     "api": "https://oathbreaker.ai/v1",
     "name": "Oathbreaker AI",
     "doc": "https://oathbreaker.ai/docs",
-    "model_count": 8
+    "model_count": 9
   },
   "obscurify": {
     "id": "obscurify",
@@ -2199,7 +2199,7 @@
     "api": "https://api.ofox.ai/v1",
     "name": "Ofox",
     "doc": "https://ofox.ai/docs",
-    "model_count": 109
+    "model_count": 112
   },
   "ollama-cloud": {
     "id": "ollama-cloud",
@@ -3020,7 +3020,7 @@
     "api": "https://tokenhub.tencentmaas.com/v1",
     "name": "Tencent TokenHub",
     "doc": "https://cloud.tencent.com/document/product/1823/130050",
-    "model_count": 34
+    "model_count": 35
   },
   "tensorx": {
     "id": "tensorx",
@@ -3129,7 +3129,7 @@
     "api": "https://tokenharbor.ai/v1",
     "name": "Token Harbor",
     "doc": "https://tokenharbor.ai/docs",
-    "model_count": 98
+    "model_count": 101
   },
   "tokenify": {
     "id": "tokenify",
@@ -3206,7 +3206,7 @@
     "api": "https://api.code.umans.ai/v1",
     "name": "Umans AI",
     "doc": "https://app.umans.ai/offers/code/docs/orgs",
-    "model_count": 11
+    "model_count": 9
   },
   "umans-ai-coding-plan": {
     "id": "umans-ai-coding-plan",
@@ -3217,7 +3217,7 @@
     "api": "https://api.code.umans.ai/v1",
     "name": "Umans AI Coding Plan",
     "doc": "https://app.umans.ai/offers/code/docs",
-    "model_count": 12
+    "model_count": 9
   },
   "unbiased": {
     "id": "unbiased",
@@ -3358,7 +3358,7 @@
     "api": "https://ark.cn-beijing.volces.com/api/v3",
     "name": "Volcengine Ark",
     "doc": "https://docs.volcengine.com/docs/ark/model-list?lang=zh",
-    "model_count": 24
+    "model_count": 25
   },
   "volcengine-coding-plan": {
     "id": "volcengine-coding-plan",
@@ -3380,7 +3380,7 @@
     "api": "https://api.vultrinference.com/v1",
     "name": "Vultr",
     "doc": "https://api.vultrinference.com/",
-    "model_count": 9
+    "model_count": 10
   },
   "wafer.ai": {
     "id": "wafer.ai",
