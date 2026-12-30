@@ -701,7 +701,7 @@
     "api": "https://api.concentrate.ai/v1",
     "name": "Concentrate",
     "doc": "https://concentrate.ai/docs",
-    "model_count": 172
+    "model_count": 173
   },
   "confidential-ai": {
     "id": "confidential-ai",
@@ -789,7 +789,7 @@
     "npm": "@ai-sdk/deepinfra",
     "name": "Deep Infra",
     "doc": "https://deepinfra.com/models",
-    "model_count": 81
+    "model_count": 82
   },
   "deepseek": {
     "id": "deepseek",
@@ -888,7 +888,7 @@
     "api": "https://api.edenai.run/v3",
     "name": "Eden AI",
     "doc": "https://www.edenai.co/docs",
-    "model_count": 258
+    "model_count": 249
   },
   "empiriolabs": {
     "id": "empiriolabs",
@@ -976,7 +976,7 @@
     "api": "https://api.fireworks.ai/inference/v1/",
     "name": "Fireworks AI",
     "doc": "https://docs.fireworks.ai/getting-started/introduction",
-    "model_count": 77
+    "model_count": 80
   },
   "fortytwo": {
     "id": "fortytwo",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 245
+    "model_count": 246
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -1792,7 +1792,7 @@
     "api": "https://api.melious.ai/v1",
     "name": "Melious",
     "doc": "https://melious.ai/docs/reference/models",
-    "model_count": 10
+    "model_count": 11
   },
   "meragpt": {
     "id": "meragpt",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 605
+    "model_count": 612
   },
   "nearai": {
     "id": "nearai",
@@ -2078,7 +2078,7 @@
     "api": "${NEON_AI_GATEWAY_BASE_URL}/v1",
     "name": "Neon",
     "doc": "https://neon.com/docs",
-    "model_count": 57
+    "model_count": 52
   },
   "neosmith": {
     "id": "neosmith",
@@ -2100,7 +2100,7 @@
     "api": "https://api.neuralwatt.com/v1",
     "name": "Neuralwatt",
     "doc": "https://docs.neuralwatt.com/quickstart",
-    "model_count": 23
+    "model_count": 27
   },
   "nodecode": {
     "id": "nodecode",
@@ -2166,7 +2166,7 @@
     "api": "https://oathbreaker.ai/v1",
     "name": "Oathbreaker AI",
     "doc": "https://oathbreaker.ai/docs",
-    "model_count": 9
+    "model_count": 10
   },
   "obscurify": {
     "id": "obscurify",
@@ -2231,7 +2231,7 @@
     "api": "https://opencode.ai/inference/openai/v1",
     "name": "OpenCode",
     "doc": "https://opencode.ai/v2/docs/console/models/",
-    "model_count": 166
+    "model_count": 167
   },
   "opencode-go": {
     "id": "opencode-go",
@@ -2450,7 +2450,7 @@
     "api": "https://api.pinference.ai/api/v1",
     "name": "Prime Inference",
     "doc": "https://docs.primeintellect.ai/inference/overview",
-    "model_count": 77
+    "model_count": 78
   },
   "privatemode-ai": {
     "id": "privatemode-ai",
@@ -3184,7 +3184,7 @@
     "api": "https://api.trustedrouter.com/v1",
     "name": "TrustedRouter",
     "doc": "https://trustedrouter.com/docs",
-    "model_count": 245
+    "model_count": 244
   },
   "trustedtokens": {
     "id": "trustedtokens",
@@ -3325,7 +3325,7 @@
     "api": "https://inference.verda.com/v1",
     "name": "Verda",
     "doc": "https://docs.verda.com/inference/quickstart/",
-    "model_count": 4
+    "model_count": 5
   },
   "vispark": {
     "id": "vispark",
