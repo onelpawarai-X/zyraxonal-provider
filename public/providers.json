@@ -601,7 +601,7 @@
     "api": "https://llm.chutes.ai/v1",
     "name": "Chutes",
     "doc": "https://llm.chutes.ai/v1/models",
-    "model_count": 41
+    "model_count": 42
   },
   "claudinio": {
     "id": "claudinio",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 604
+    "model_count": 605
   },
   "nearai": {
     "id": "nearai",
@@ -2055,7 +2055,7 @@
     "api": "https://cloud-api.near.ai/v1",
     "name": "NEAR AI Cloud",
     "doc": "https://docs.near.ai/",
-    "model_count": 61
+    "model_count": 60
   },
   "nebius": {
     "id": "nebius",
@@ -3184,7 +3184,7 @@
     "api": "https://api.trustedrouter.com/v1",
     "name": "TrustedRouter",
     "doc": "https://trustedrouter.com/docs",
-    "model_count": 246
+    "model_count": 245
   },
   "trustedtokens": {
     "id": "trustedtokens",
