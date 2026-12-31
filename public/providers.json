@@ -723,7 +723,7 @@
     "api": "https://inference.coralbricks.ai/v1",
     "name": "CoralBricks",
     "doc": "https://www.coralbricks.ai/docs",
-    "model_count": 4
+    "model_count": 7
   },
   "cortecs": {
     "id": "cortecs",
@@ -734,7 +734,7 @@
     "api": "https://api.cortecs.ai/v1",
     "name": "Cortecs",
     "doc": "https://api.cortecs.ai/v1/models",
-    "model_count": 115
+    "model_count": 116
   },
   "crossmodel": {
     "id": "crossmodel",
@@ -976,7 +976,7 @@
     "api": "https://api.fireworks.ai/inference/v1/",
     "name": "Fireworks AI",
     "doc": "https://docs.fireworks.ai/getting-started/introduction",
-    "model_count": 80
+    "model_count": 84
   },
   "fortytwo": {
     "id": "fortytwo",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 589
+    "model_count": 591
   },
   "llmtr": {
     "id": "llmtr",
@@ -1956,7 +1956,7 @@
     "api": "https://api.modular.com/v1",
     "name": "Modular",
     "doc": "https://docs.modular.com/models",
-    "model_count": 8
+    "model_count": 9
   },
   "moneo": {
     "id": "moneo",
@@ -1978,7 +1978,7 @@
     "api": "https://api.moonshot.ai/v1",
     "name": "Moonshot AI",
     "doc": "https://platform.kimi.ai/docs/api/chat",
-    "model_count": 7
+    "model_count": 4
   },
   "moonshotai-cn": {
     "id": "moonshotai-cn",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 614
+    "model_count": 611
   },
   "nearai": {
     "id": "nearai",
@@ -2066,7 +2066,7 @@
     "api": "https://api.tokenfactory.nebius.com/v1",
     "name": "Nebius Token Factory",
     "doc": "https://docs.tokenfactory.nebius.com/",
-    "model_count": 26
+    "model_count": 27
   },
   "neon": {
     "id": "neon",
@@ -2210,7 +2210,7 @@
     "api": "https://ollama.com/v1",
     "name": "Ollama Cloud",
     "doc": "https://docs.ollama.com/cloud",
-    "model_count": 32
+    "model_count": 33
   },
   "openai": {
     "id": "openai",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 384
+    "model_count": 383
   },
   "opper": {
     "id": "opper",
@@ -3009,7 +3009,7 @@
     "api": "https://tokenhub-intl.tencentcloudmaas.com/plan/v3",
     "name": "Tencent Token Plan (International)",
     "doc": "https://intl.cloud.tencent.com/document/product/1300/81315",
-    "model_count": 18
+    "model_count": 19
   },
   "tencent-tokenhub": {
     "id": "tencent-tokenhub",
@@ -3184,7 +3184,7 @@
     "api": "https://api.trustedrouter.com/v1",
     "name": "TrustedRouter",
     "doc": "https://trustedrouter.com/docs",
-    "model_count": 244
+    "model_count": 238
   },
   "trustedtokens": {
     "id": "trustedtokens",
