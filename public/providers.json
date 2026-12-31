@@ -701,7 +701,7 @@
     "api": "https://api.concentrate.ai/v1",
     "name": "Concentrate",
     "doc": "https://concentrate.ai/docs",
-    "model_count": 173
+    "model_count": 172
   },
   "confidential-ai": {
     "id": "confidential-ai",
@@ -899,7 +899,7 @@
     "api": "https://api.empiriolabs.ai/v1",
     "name": "EmpirioLabs AI",
     "doc": "https://docs.empiriolabs.ai",
-    "model_count": 83
+    "model_count": 82
   },
   "engy": {
     "id": "engy",
@@ -1506,7 +1506,7 @@
     "api": "https://kenari.id/v1",
     "name": "Kenari",
     "doc": "https://kenari.id/docs",
-    "model_count": 87
+    "model_count": 88
   },
   "kilo": {
     "id": "kilo",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 588
+    "model_count": 589
   },
   "llmtr": {
     "id": "llmtr",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 612
+    "model_count": 614
   },
   "nearai": {
     "id": "nearai",
@@ -2559,7 +2559,7 @@
     "api": "https://router.requesty.ai/v1",
     "name": "Requesty",
     "doc": "https://www.requesty.ai/models",
-    "model_count": 214
+    "model_count": 242
   },
   "respan": {
     "id": "respan",
@@ -3314,7 +3314,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 429
+    "model_count": 427
   },
   "verda": {
     "id": "verda",
