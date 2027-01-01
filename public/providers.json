@@ -284,7 +284,7 @@
     "npm": "@ai-sdk/amazon-bedrock",
     "name": "Amazon Bedrock",
     "doc": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
-    "model_count": 228
+    "model_count": 230
   },
   "ambient": {
     "id": "ambient",
@@ -360,7 +360,7 @@
     "api": "https://api.apiko.app/v1",
     "name": "APIKO",
     "doc": "https://apiko.app/docs/introduction",
-    "model_count": 3
+    "model_count": 13
   },
   "arcee": {
     "id": "arcee",
@@ -888,7 +888,7 @@
     "api": "https://api.edenai.run/v3",
     "name": "Eden AI",
     "doc": "https://www.edenai.co/docs",
-    "model_count": 249
+    "model_count": 242
   },
   "empiriolabs": {
     "id": "empiriolabs",
@@ -1329,7 +1329,7 @@
     "api": "https://api.inferall.ai/v1",
     "name": "InferAll",
     "doc": "https://inferall.ai/docs",
-    "model_count": 3
+    "model_count": 9
   },
   "inference": {
     "id": "inference",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 591
+    "model_count": 592
   },
   "llmtr": {
     "id": "llmtr",
@@ -2668,7 +2668,7 @@
     "api": "https://api.sandbase.ai/v1",
     "name": "SandBase",
     "doc": "https://www.sandbase.ai/docs/model-api-reference/llm-models",
-    "model_count": 10
+    "model_count": 11
   },
   "sap-ai-core": {
     "id": "sap-ai-core",
@@ -3314,7 +3314,7 @@
     "npm": "@ai-sdk/gateway",
     "name": "Vercel AI Gateway",
     "doc": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
-    "model_count": 427
+    "model_count": 426
   },
   "verda": {
     "id": "verda",
