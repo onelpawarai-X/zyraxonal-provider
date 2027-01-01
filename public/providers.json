@@ -306,7 +306,7 @@
     "api": "https://developer.amd.com.cn/radeon/api/v1",
     "name": "AMD Token Factory (China)",
     "doc": "https://developer.amd.com.cn/radeon/tokenfactory",
-    "model_count": 13
+    "model_count": 12
   },
   "amd-tokenlab": {
     "id": "amd-tokenlab",
@@ -734,7 +734,7 @@
     "api": "https://api.cortecs.ai/v1",
     "name": "Cortecs",
     "doc": "https://api.cortecs.ai/v1/models",
-    "model_count": 116
+    "model_count": 117
   },
   "crossmodel": {
     "id": "crossmodel",
@@ -789,7 +789,7 @@
     "npm": "@ai-sdk/deepinfra",
     "name": "Deep Infra",
     "doc": "https://deepinfra.com/models",
-    "model_count": 82
+    "model_count": 79
   },
   "deepseek": {
     "id": "deepseek",
@@ -1241,7 +1241,7 @@
     "api": "https://router.huggingface.co/v1",
     "name": "Hugging Face",
     "doc": "https://huggingface.co/docs/inference-providers",
-    "model_count": 111
+    "model_count": 110
   },
   "humain": {
     "id": "humain",
@@ -1517,7 +1517,7 @@
     "api": "https://api.kilo.ai/api/gateway",
     "name": "Kilo Gateway",
     "doc": "https://kilo.ai",
-    "model_count": 477
+    "model_count": 479
   },
   "kimchi": {
     "id": "kimchi",
@@ -1660,7 +1660,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "DevPass (LLM Gateway)",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 246
+    "model_count": 244
   },
   "llmgateway-providers": {
     "id": "llmgateway-providers",
@@ -1671,7 +1671,7 @@
     "api": "https://api.llmgateway.io/v1",
     "name": "LLM Gateway",
     "doc": "https://docs.llmgateway.io/",
-    "model_count": 592
+    "model_count": 588
   },
   "llmtr": {
     "id": "llmtr",
@@ -2044,7 +2044,7 @@
     "api": "https://nano-gpt.com/api/v1",
     "name": "NanoGPT",
     "doc": "https://docs.nano-gpt.com",
-    "model_count": 611
+    "model_count": 608
   },
   "nearai": {
     "id": "nearai",
@@ -2264,7 +2264,7 @@
     "api": "https://openrouter.ai/api/v1",
     "name": "OpenRouter",
     "doc": "https://openrouter.ai/models",
-    "model_count": 383
+    "model_count": 384
   },
   "opper": {
     "id": "opper",
@@ -2559,7 +2559,7 @@
     "api": "https://router.requesty.ai/v1",
     "name": "Requesty",
     "doc": "https://www.requesty.ai/models",
-    "model_count": 242
+    "model_count": 214
   },
   "respan": {
     "id": "respan",
@@ -2800,7 +2800,7 @@
     "api": "https://api.sparrowcodes.com/v1",
     "name": "SparrowCodes",
     "doc": "https://sparrowcodes.com/models",
-    "model_count": 19
+    "model_count": 74
   },
   "stackit": {
     "id": "stackit",
