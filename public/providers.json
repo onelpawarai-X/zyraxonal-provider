@@ -723,7 +723,7 @@
     "api": "https://inference.coralbricks.ai/v1",
     "name": "CoralBricks",
     "doc": "https://www.coralbricks.ai/docs",
-    "model_count": 7
+    "model_count": 14
   },
   "cortecs": {
     "id": "cortecs",
@@ -2066,7 +2066,7 @@
     "api": "https://api.tokenfactory.nebius.com/v1",
     "name": "Nebius Token Factory",
     "doc": "https://docs.tokenfactory.nebius.com/",
-    "model_count": 27
+    "model_count": 28
   },
   "neon": {
     "id": "neon",
